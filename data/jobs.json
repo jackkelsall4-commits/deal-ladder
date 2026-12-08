@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T17:55:23Z",
- "seconds": 1595,
+ "generated_at": "2026-12-08T17:32:17Z",
+ "seconds": 1576,
  "sources": [
   {
    "source": "Adzuna",
@@ -35,8 +35,8 @@
   {
    "source": "Blackstone",
    "kind": "workday",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)"
   },
   {
    "source": "Carlyle",
@@ -47,8 +47,8 @@
   {
    "source": "Citi",
    "kind": "workday",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)"
   },
   {
    "source": "Deloitte UK",
@@ -73,19 +73,19 @@
    "source": "Evelyn Partners",
    "kind": "smartrecruiters",
    "ok": true,
-   "count": 20
+   "count": 18
   },
   {
    "source": "Evercore",
    "kind": "oleeo",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "source": "FRP Advisory",
    "kind": "smartrecruiters",
    "ok": true,
-   "count": 41
+   "count": 42
   },
   {
    "source": "General Atlantic",
@@ -97,7 +97,7 @@
    "source": "Goldman Sachs",
    "kind": "goldman",
    "ok": true,
-   "count": 432
+   "count": 429
   },
   {
    "source": "Grant Thornton UK",
@@ -110,7 +110,7 @@
    "source": "HSBC",
    "kind": "eightfold",
    "ok": true,
-   "count": 67
+   "count": 69
   },
   {
    "source": "Houlihan Lokey",
@@ -135,19 +135,19 @@
    "source": "J.P. Morgan",
    "kind": "oracle",
    "ok": true,
-   "count": 361
+   "count": 364
   },
   {
    "source": "Jefferies",
    "kind": "oleeo",
    "ok": true,
-   "count": 27
+   "count": 13
   },
   {
    "source": "KPMG UK",
    "kind": "kpmg",
    "ok": true,
-   "count": 215
+   "count": 216
   },
   {
    "source": "Lazard",
@@ -159,7 +159,7 @@
    "source": "Lincoln International",
    "kind": "greenhouse",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "source": "Lloyds Banking Group",
@@ -183,8 +183,9 @@
   {
    "source": "Morgan Stanley",
    "kind": "workday",
-   "ok": true,
-   "count": 26
+   "ok": false,
+   "error": "https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
+   "carried": 1
   },
   {
    "source": "PwC",
@@ -215,7 +216,7 @@
    "source": "Teneo",
    "kind": "greenhouse",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "source": "William Blair",
@@ -227,10 +228,10 @@
    "source": "eFinancialCareers",
    "kind": "efc",
    "ok": true,
-   "count": 273
+   "count": 270
   }
  ],
- "total_seen": 1021,
+ "total_seen": 971,
  "jobs": [
   {
    "source": "greenhouse",
@@ -608,46 +609,93 @@
    "advert_read": true
   },
   {
-   "source": "avature",
-   "company": "Deloitte UK",
-   "category": "big4",
-   "title": "Assistant Manager, Commercial & Financial Advisory",
-   "location": "Manchester",
-   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Manager-Commercial-Financial-Advisory/25563",
-   "posted": "2026-10-21",
-   "department": "Strategy, Risk & Transactions Advisory",
-   "description": "article__content__view\"> Location Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 21-Oct-2026 Req # 25563 Job description Connect to your Industry Our Infrastructure and Capital Projects team (I&CP) provides market leading c",
+   "source": "efinancialcareers",
+   "company": "JPMorgan Chase & Co.",
+   "category": "bulge_bracket",
+   "title": "Business Management Associate, Commercial & Investment Bank",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Business_Management_Associate_Commercial__Investment_Bank.id25064192",
+   "posted": "2026-12-08",
+   "department": "",
+   "description": "Business Management Associate, Commercial & Investment Bank Job Description The Commercial & Investment Bank (CIB) Finance & Business Management (F&BM) team seeks an Associate to support the day-to-day business management agenda for Digital & Platform Services, its leadership, an",
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "salary_text": "",
+   "salary_text": "Competitive",
    "workplace": null,
-   "extra": {},
-   "src": "Deloitte UK",
-   "category_label": "Big 4",
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "back",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Investment banking"
+   ],
+   "workplace_type": "unknown",
+   "summary": "As an Associate in Finance & Business Management , you will support business management priorities and investment oversight for Digital & Platform Services and the data and artificial intelligence organization.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 72000.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.62,
+   "flags": [],
+   "pros": [],
+   "match": 44640,
+   "deal_exp": null,
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "Kroll",
+   "category": "mid_tier",
+   "title": "Senior Associate, Transaction Advisory Services",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Senior_Associate_Transaction_Advisory_Services.id25061701",
+   "posted": "2026-12-07",
+   "department": "",
+   "description": "Senior Associate, Transaction Advisory Services Job Description Kroll's Transaction Advisory Services practice provides seamless analytical advisory through the deal continuum, from transaction origination to closing. Day to day responsibilities: • Examining historical trends and",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Mid-tier advisory",
    "level": "mid",
    "function": "front",
    "region": "UK",
    "interest": 1.0,
    "tracks": [
-    "Transaction services",
-    "Finance"
+    "Transaction services"
    ],
    "workplace_type": "hybrid",
-   "summary": "Article__content__view\"> Location Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 21-Oct-2026 Req # 25563 Job description Connect to your Industry Our…",
+   "summary": "Senior Associate, Transaction Advisory Services Job Description Kroll's Transaction Advisory Services practice provides seamless analytical advisory through the deal continuum, from transaction origination to…",
    "currency": "GBP",
    "base_pay": null,
-   "comp": 49300.0,
+   "comp": 52000,
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "reach": 0.85,
+   "reach": 0.81,
    "flags": [],
    "pros": [
-    "Asks for audit, accountancy - core to your 5 yrs of audit",
+    "Asks for 2+ yrs (related accounting or finance work experience) - you have 5",
+    "Asks for accounting - core to your 5 yrs of audit",
+    "Excel-heavy",
     "Audit to TS / corporate finance at a Big 4 or mid-tier firm is the standard move"
    ],
-   "match": 39717,
+   "match": 44431,
    "deal_exp": null,
    "advert_read": true
   },
@@ -1074,55 +1122,6 @@
   },
   {
    "source": "efinancialcareers",
-   "company": "Selby Jennings",
-   "category": "other",
-   "title": "Investment Banking Associate - Healthcare M&A",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Banking_Associate_-_Healthcare_MA.id25019836",
-   "posted": "2026-12-02",
-   "department": "",
-   "description": "Investment Banking Associate - Healthcare M&A Overview An opportunity to join a leading healthcare M&A advisory team focused exclusively on sell-side transactions. The team advises founders, entrepreneurs, corporates and private equity-backed businesses on strategic exits across ",
-   "salary_min": 135000.0,
-   "salary_max": 135000.0,
-   "salary_currency": null,
-   "salary_text": "Negotiable",
-   "workplace": null,
-   "extra": {
-    "closes": "2026-12-20"
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A",
-    "Investment banking"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Investment Banking Associate - Healthcare M&A Overview An opportunity to join a leading healthcare M&A advisory team focused exclusively on sell-side transactions.",
-   "currency": "GBP",
-   "base_pay": 135000,
-   "comp": 141800.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    135000.0,
-    135000.0
-   ],
-   "pay_all_in": false,
-   "reach": 0.26,
-   "flags": [
-    "Advert text not read - check whether deal experience is required",
-    "IB / PE associate roles nearly always ask for prior deal experience - check the advert"
-   ],
-   "pros": [],
-   "match": 37351,
-   "deal_exp": null,
-   "advert_read": false
-  },
-  {
-   "source": "efinancialcareers",
    "company": "Marks Sattin FS",
    "category": "other",
    "title": "Senior Fund Controller - Direct Lending",
@@ -1175,12 +1174,12 @@
    "source": "efinancialcareers",
    "company": "Kroll",
    "category": "mid_tier",
-   "title": "Senior Associate, Transaction Advisory Services",
+   "title": "Senior Associate, Technical Accounting Advisory (M&A)",
    "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Senior_Associate_Transaction_Advisory_Services.id25061701",
-   "posted": "2026-12-07",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Senior_Associate_Technical_Accounting_Advisory_MA.id24189380",
+   "posted": "2026-12-08",
    "department": "",
-   "description": "Job Description Kroll's Transaction Advisory Services practice provides seamless analytical advisory through the deal continuum, from transaction origination to closing. Day to day responsibilities: Examining historical trends and discussing significant fluctuations and non-recur",
+   "description": "Job Description If you enjoy digging into an IFRS question and explaining what it means for a client, this role lets you do that work on M&A transactions. You'll help clients assess accounting issues before a deal closes, work through questions such as how to account for a busine",
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -1196,10 +1195,11 @@
    "region": "UK",
    "interest": 1.0,
    "tracks": [
-    "Transaction services"
+    "Corporate finance / M&A",
+    "Finance"
    ],
    "workplace_type": "unknown",
-   "summary": "Kroll's Transaction Advisory Services practice provides seamless analytical advisory through the deal continuum, from transaction origination to closing.",
+   "summary": "If you enjoy digging into an IFRS question and explaining what it means for a client, this role lets you do that work on M&A transactions.",
    "currency": "GBP",
    "base_pay": null,
    "comp": 52000,
@@ -1544,6 +1544,49 @@
    "stale_since": "2026-12-01"
   },
   {
+   "source": "oracle",
+   "company": "J.P. Morgan",
+   "category": "bulge_bracket",
+   "title": "Public Sector Group – Sovereign Advisory Analyst, London",
+   "location": "LONDON, United Kingdom",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808270",
+   "posted": "2026-12-08",
+   "department": "Analysts / Program Analysts & Associate",
+   "description": "Job Summary: As an Analyst in our Sovereign Advisory team, you will play a vital and accountable role in all aspects of supporting sovereign advisory mandates. The Sovereign Advisory function works hand-in-hand with central banks, ministries of finance and economy, and multilater",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "J.P. Morgan",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Investment banking",
+    "Finance"
+   ],
+   "workplace_type": "unknown",
+   "summary": "As an Analyst in our Sovereign Advisory team, you will play a vital and accountable role in all aspects of supporting sovereign advisory mandates.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 100000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.3,
+   "flags": [
+    "Analyst roles at banks and funds are very competitive, and you'd join below your current grade"
+   ],
+   "pros": [],
+   "match": 30000,
+   "deal_exp": null,
+   "advert_read": true
+  },
+  {
    "source": "greenhouse",
    "company": "Teneo",
    "category": "mid_tier",
@@ -1638,50 +1681,6 @@
    "match": 28363,
    "deal_exp": null,
    "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Aviva",
-   "category": "other",
-   "title": "Senior M&A Underwriter",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Senior_MA_Underwriter.id25048451",
-   "posted": "2026-12-02",
-   "department": "",
-   "description": "This is a great job for someone who... is either an experienced M&A lawyer or M&A/Transactional Risk insurance underwriter and is looking to take the next step in their career. You enjoy building strong relationships, making commercial decisions, and working on complex, high-valu",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": ""
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A"
-   ],
-   "workplace_type": "unknown",
-   "summary": "This is a great job for someone who... is either an experienced M&A lawyer or M&A/Transactional Risk insurance underwriter and is looking to take the next step in their career.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 52000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.53,
-   "flags": [
-    "Advert text not read - check whether deal experience is required"
-   ],
-   "pros": [],
-   "match": 27404,
-   "deal_exp": null,
-   "advert_read": false
   },
   {
    "source": "efinancialcareers",
@@ -2767,52 +2766,6 @@
    "advert_read": true
   },
   {
-   "source": "efinancialcareers",
-   "company": "GIC Private Limited",
-   "category": "other",
-   "title": "AVP, Transaction Management, Private Equity (2-Year Contract)",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-AVP_Transaction_Management_Private_Equity_2-Year_Contract.id24555905",
-   "posted": "2026-10-17",
-   "department": "",
-   "description": "GIC is one of the world's largest sovereign wealth funds. With over 2,000 employees across 11 offices around the world, we invest in more than 40 countries globally across asset classes and businesses. Working at GIC gives you exposure to an extraordinary network of the world's i",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity",
-    "Transaction services"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "The Investment Services and Transaction Management team leverages data and emerging technology to provide investment services and transaction management services to the Private Equity investment teams globally.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 75000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.24,
-   "flags": [
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [],
-   "match": 19294,
-   "deal_exp": null,
-   "advert_read": true
-  },
-  {
    "source": "kpmg",
    "company": "KPMG UK",
    "category": "big4",
@@ -3056,7 +3009,7 @@
    "title": "Origination Manager, Specialised Healthcare Private Equity, London, UK",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Origination_Manager_Specialised_Healthcare_Private_Equity_London_UK.id24998793",
-   "posted": "2026-12-02",
+   "posted": "2026-12-08",
    "department": "",
    "description": "Origination Manager, Specialised Healthcare Private Equity, London, UK When you click apply, you will be redirected to the company’s website . Please ensure you have completed the company’s application process on their platform to fully apply. About our client Our client is an es",
    "salary_min": null,
@@ -3378,51 +3331,6 @@
    "advert_read": true
   },
   {
-   "source": "efinancialcareers",
-   "company": "Ryan, LLC",
-   "category": "other",
-   "title": "Vice President, Corporate Development",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Vice_President_Corporate_Development.id24502630",
-   "posted": "2026-07-10",
-   "department": "",
-   "description": "Why Ryan? Flexibility Built for Life: Hybrid and remote work options, depending on the role Support Wherever You Work: Monthly reimbursements for eligible commuter expenses when working onsite, as well as phone and home internet costs Investing in Your Future: Professional certif",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": ""
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 75000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.21,
-   "flags": [
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
-    "Advert text not read - check whether deal experience is required"
-   ],
-   "pros": [],
-   "match": 16400,
-   "deal_exp": null,
-   "advert_read": false
-  },
-  {
    "source": "smartrecruiters",
    "company": "FRP Advisory",
    "category": "mid_tier",
@@ -3511,6 +3419,51 @@
    "advert_read": false
   },
   {
+   "source": "efinancialcareers",
+   "company": "Ryan, LLC",
+   "category": "other",
+   "title": "Vice President, Corporate Development",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Vice_President_Corporate_Development.id24502630",
+   "posted": "2026-07-10",
+   "department": "",
+   "description": "Why Ryan? Competitive Compensation and Benefits Business Connectivity Reimbursement (Phone/Internet) Gym Membership or Equipment Reimbursement LinkedIn Learning Subscription Flexible Work Environment Tuition Reimbursement After One Year of Service Accelerated Career Path Award-Wi",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A"
+   ],
+   "workplace_type": "unknown",
+   "summary": "This is a global position offering exposure to a variety of transaction types",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 75000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.21,
+   "flags": [
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
+    "Advert text not read - check whether deal experience is required"
+   ],
+   "pros": [],
+   "match": 15619,
+   "deal_exp": null,
+   "advert_read": false
+  },
+  {
    "source": "greenhouse",
    "company": "Teneo",
    "category": "mid_tier",
@@ -3558,97 +3511,6 @@
    "match": 14872,
    "deal_exp": null,
    "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "PER, Private Equity Recruitment",
-   "category": "other",
-   "title": "Investment Executive, Leading Mid-Market Private Equity, London, UK",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Executive_Leading_Mid-Market_Private_Equity_London_UK.id25053271",
-   "posted": "2026-12-03",
-   "department": "",
-   "description": "When you click apply, you will be redirected to the company’s website . Please ensure you have completed the company’s application process on their platform to fully apply. About our client We are working with a fund that is widely recognised as one of the most active investors i",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": ""
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "entry",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity"
-   ],
-   "workplace_type": "unknown",
-   "summary": "About our client We are working with a fund that is widely recognised as one of the most active investors into the UK mid-market.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 34000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.42,
-   "flags": [
-    "Advert text not read - check whether deal experience is required"
-   ],
-   "pros": [],
-   "match": 14450,
-   "deal_exp": null,
-   "advert_read": false
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Goodman Masson",
-   "category": "other",
-   "title": "M&A Analyst 2- Energy & Infrastructure Investment Banking",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-MA_Analyst_2-_Energy__Infrastructure_Investment_Banking.id11476256",
-   "posted": "2026-12-01",
-   "department": "",
-   "description": "A leading global investment bank is expanding their European Energy & Infra team in London and seeking someone at Analyst 2. This is a high profile, large, established and successful platform that centres on Renewables, Transition, P&U, BESS, broader Power generation across the r",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "High + bonus",
-   "workplace": null,
-   "extra": {
-    "closes": ""
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "entry",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A",
-    "Investment banking",
-    "Private equity",
-    "Finance"
-   ],
-   "workplace_type": "unknown",
-   "summary": "A leading global investment bank is expanding their European Energy & Infra team in London and seeking someone at Analyst 2.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 34000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.42,
-   "flags": [
-    "Advert text not read - check whether deal experience is required"
-   ],
-   "pros": [],
-   "match": 14450,
-   "deal_exp": null,
-   "advert_read": false
   },
   {
    "source": "efinancialcareers",
@@ -4019,7 +3881,7 @@
    "title": "Experienced Investment Associate, Leading Mid-Market Fund, London, UK",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Experienced_Investment_Associate_Leading_Mid-Market_Fund_London_UK.id24795100",
-   "posted": "2026-12-02",
+   "posted": "2026-12-08",
    "department": "",
    "description": "When you click apply, you will be redirected to the company’s website . Please ensure you have completed the company’s application process on their platform to fully apply. About our client Our client is a highly regarded private equity firm that is widely recognised as a leader ",
    "salary_min": null,
@@ -4519,6 +4381,62 @@
    "advert_read": true
   },
   {
+   "source": "efinancialcareers",
+   "company": "Selby Jennings",
+   "category": "other",
+   "title": "Investment Banking Associate - Healthcare M&A",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Banking_Associate_-_Healthcare_MA.id25019836",
+   "posted": "2026-12-08",
+   "department": "",
+   "description": "Investment Banking Associate - Healthcare M&A Overview An opportunity to join a leading healthcare M&A advisory team focused exclusively on sell-side transactions. The team advises founders, entrepreneurs, corporates and private equity-backed businesses on strategic exits across ",
+   "salary_min": 135000.0,
+   "salary_max": 135000.0,
+   "salary_currency": null,
+   "salary_text": "Negotiable",
+   "workplace": null,
+   "extra": {
+    "closes": "2026-12-20",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Investment banking",
+    "Transaction services",
+    "Private equity",
+    "PE portfolio / fund finance",
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Investment Banking Associate - Healthcare M&A Overview An opportunity to join a leading healthcare M&A advisory team focused exclusively on sell-side transactions.",
+   "currency": "GBP",
+   "base_pay": 135000,
+   "comp": 141800.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    135000.0,
+    135000.0
+   ],
+   "pay_all_in": false,
+   "reach": 0.06,
+   "flags": [
+    "Requires previous deal experience (\"3-4+ years of m&a, corporate finance or investment banking experience\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
+   ],
+   "pros": [
+    "Asks for big 4 - core to your 5 yrs of audit"
+   ],
+   "match": 8859,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
    "source": "smartrecruiters",
    "company": "FRP Advisory",
    "category": "mid_tier",
@@ -4791,6 +4709,52 @@
    "match": 7185,
    "deal_exp": null,
    "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "GIC Private Limited",
+   "category": "other",
+   "title": "AVP, Transaction Management, Private Equity (2-Year Contract)",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-AVP_Transaction_Management_Private_Equity_2-Year_Contract.id24555905",
+   "posted": "2026-10-17",
+   "department": "",
+   "description": "GIC is one of the world's largest sovereign wealth funds. With over 2,000 employees across 11 offices around the world, we invest in more than 40 countries globally across asset classes and businesses. Working at GIC gives you exposure to an extraordinary network of the world's i",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Private equity"
+   ],
+   "workplace_type": "unknown",
+   "summary": "The Investment Services and Transaction Management tea",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 68000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.1,
+   "flags": [
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
+    "Advert text not read - check whether deal experience is required",
+    "IB / PE associate roles nearly always ask for prior deal experience - check the advert"
+   ],
+   "pros": [],
+   "match": 7080,
+   "deal_exp": null,
+   "advert_read": false
   },
   {
    "source": "efinancialcareers",
@@ -6428,14 +6392,14 @@
   },
   {
    "source": "efinancialcareers",
-   "company": "JPMorgan Chase & Co.",
+   "company": "Goldman Sachs, Inc.",
    "category": "bulge_bracket",
-   "title": "Investment Banking - EMEA M&A Diversified Industries - Associate - London",
+   "title": "Global Banking & Markets, Investment Banking, Classic, TMT, Associate, London",
    "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Banking_-_EMEA_MA_Diversified_Industries_-_Associate_-_London.id24982462",
-   "posted": "2026-11-08",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Global_Banking__Markets_Investment_Banking_Classic_TMT_Associate_London.id25034827",
+   "posted": "2026-12-08",
    "department": "",
-   "description": "Investment Banking - EMEA M&A Diversified Industries - Associate - London Job Description This is an exciting opportunity for someone who is highly motivated to work in a dynamic team and to contribute to our Investment Banking business. Our EMEA M&A Diversified Industries team i",
+   "description": "Global Banking & Markets, Investment Banking, Classic, TMT, Associate, London Job Description Role Responsibilities Our Associates play an important role in developing and strengthening our client relationships, participating on our advisory teams and in structuring and executing",
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -6452,12 +6416,11 @@
    "region": "UK",
    "interest": 1.0,
    "tracks": [
-    "Corporate finance / M&A",
     "Investment banking",
-    "Valuations / restructuring"
+    "Corporate finance / M&A"
    ],
    "workplace_type": "unknown",
-   "summary": "As an Associate in the Investment Banking EMEA M&A Diversified Industries team, you will play a vital role in maintaining a strategic dialog with key clients and executing M&A transactions, working closely…",
+   "summary": "Global Banking & Markets, Investment Banking, Classic, TMT, Associate, London Job Description Role Responsibilities Our Associates play an important role in developing and strengthening our client…",
    "currency": "GBP",
    "base_pay": null,
    "comp": 160000,
@@ -6466,7 +6429,7 @@
    "pay_all_in": null,
    "reach": 0.03,
    "flags": [
-    "Requires previous deal experience (\"proven investment banking experience, with emphasis on live executions\")",
+    "Requires previous deal experience (\"they will gain exposure to the firm's businesses and expand their knowledge of the…\")",
     "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
     "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
    ],
@@ -6522,54 +6485,6 @@
    "pros": [
     "Excel-heavy"
    ],
-   "match": 4762,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Goldman Sachs, Inc.",
-   "category": "bulge_bracket",
-   "title": "Global Banking & Markets, Private, Investment Banking, Classic, Consumer Retail, London, Associate",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Global_Banking__Markets_Private_Investment_Banking_Classic_Consumer_Retail_London_Associate.id25034838",
-   "posted": "2026-12-01",
-   "department": "",
-   "description": "Global Banking & Markets, Private, Investment Banking, Classic, Consumer Retail, London, Associate Job Description We are looking for an Associate to join our Consumer Retail Investment Banking team in London and use their skills and ideas to make an impact to the success of Gold",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investment banking",
-    "Corporate finance / M&A"
-   ],
-   "workplace_type": "unknown",
-   "summary": "They will gain exposure to the firm's businesses and expand their knowledge of the investment banking industry, as they develop key analytical, communications and marketing skills.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 160000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.03,
-   "flags": [
-    "Requires previous deal experience (\"they will gain exposure to the firm's businesses and expand their knowledge of the…\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
-    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
-   ],
-   "pros": [],
    "match": 4762,
    "deal_exp": "required",
    "advert_read": true
@@ -6777,7 +6692,7 @@
    "title": "Associate Director, Investment banking- Energy",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Associate_Director_Investment_banking-_Energy.id25035136",
-   "posted": "2026-12-02",
+   "posted": "2026-12-08",
    "department": "",
    "description": "Associate Director, Energy Investment Banking London | Leading Global Investment Bank Join a Growing Energy Advisory Platform with Strong Deal Flow and International Exposure A leading global investment bank is looking to hire an Associate Director to join its Energy Investment B",
    "salary_min": 165000.0,
@@ -6877,7 +6792,7 @@
    "title": "Assoc 3-VP2 M&A - Energy & Power, Utilities & Infrastructure M&A - global investment bank",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Assoc_3-VP2_MA_-_Energy__Power_Utilities__Infrastructure_MA_-_global_investment_bank.id24428865",
-   "posted": "2026-12-01",
+   "posted": "2026-12-07",
    "department": "",
    "description": "A leading investment banking name is expanding their London based Energy & Infrastructure group and seeking a VP (or Senior Associate) to oversee execution expertise and partner with seniors on origination. This is an exciting time for the platform as it receives significant inve",
    "salary_min": null,
@@ -7067,55 +6982,6 @@
    "deal_exp": "required",
    "advert_read": true,
    "stale_since": "2026-12-01"
-  },
-  {
-   "source": "radancy",
-   "company": "BDO UK",
-   "category": "mid_tier",
-   "title": "Financial Reporting Manager",
-   "location": "Guildford, United Kingdom",
-   "url": "https://careers.bdo.co.uk/job/guildford/financial-reporting-manager/1469/45417993664",
-   "posted": "",
-   "department": "",
-   "description": "Succeed by shaping what matters We’re BDO, one of the UK’s largest accountancy and business advisory organisations, helping ambitious businesses, their owners and management teams navigate a changing world. With circa 8,500 people across the UK and Ireland, backed by a global net",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "BDO UK",
-   "category_label": "Mid-tier advisory",
-   "level": "senior",
-   "function": "back",
-   "region": "UK",
-   "interest": 0.7,
-   "tracks": [
-    "Finance",
-    "PE portfolio / fund finance"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "You’ll have A Manager to join the Financial Reporting team part of Business Services Outsourcing (BSO). In this role you will help us deliver exceptional client service to our client base.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 58600.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.09,
-   "flags": [
-    "Wants an established client book / origination record",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Wants people management - you run audit teams as an Assistant Manager",
-    "Wants a qualified accountant - you're ICAEW ACA qualified",
-    "Asks for financial reporting, accounting - core to your 5 yrs of audit",
-    "Excel-heavy"
-   ],
-   "match": 3994,
-   "deal_exp": null,
-   "advert_read": true
   },
   {
    "source": "efinancialcareers",
@@ -8256,7 +8122,7 @@
    "title": "Business Services M&A (Analyst 3 to Associate 2) - global boutique investment bank",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Business_Services_MA_Analyst_3_to_Associate_2_-_global_boutique_investment_bank.id23150098",
-   "posted": "2026-12-01",
+   "posted": "2026-12-07",
    "department": "",
    "description": "A significant Business Services M&A platform on the front foot, gaining market share and expanding. The team has multiple European MDs, boasts strong deal flow and an excellent track record. Deals are broadly ~100-500m EV and they are focused on mid-market private equity with a n",
    "salary_min": null,
@@ -8452,7 +8318,7 @@
    "title": "Investment Banking M&A Senior Analyst (Secondaries)",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Banking_MA_Senior_Analyst_Secondaries.id25046956",
-   "posted": "2026-12-01",
+   "posted": "2026-12-07",
    "department": "",
    "description": "Senior Analyst Investment Banking M&A- Secondaries Overview An established Investment Banking Advisory team is seeking to hire a senior analyst to support increasing transaction activity across both LP-led and GP-led secondary transactions. This is a growth hire offering exposure",
    "salary_min": null,
@@ -8489,6 +8355,54 @@
    "reach": 0.06,
    "flags": [
     "Requires previous deal experience (\"1-2 years of full-time experience within m&a, private equity, private capital advisory…\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
+   ],
+   "pros": [],
+   "match": 3095,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "Goodman Masson",
+   "category": "other",
+   "title": "Associate 3 to VP2 - Consumer (inc Consumer Health) & Retail investment banking",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Associate_3_to_VP2_-_Consumer_inc_Consumer_Health__Retail_investment_banking.id10564130",
+   "posted": "2026-12-07",
+   "department": "",
+   "description": "A tier 1 Consumer & Retail investment banking franchise is seeking a Consumer and Retail banker in London. Consumer, Retail and/or Healthcare experience accrued in a well-regarded investment bank or boutique is required. Broader Consumer and Retail experience and/or specific expe",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Bulge bracket",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Investment banking",
+    "Transaction services",
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "unknown",
+   "summary": "A tier 1 Consumer & Retail investment banking franchise is seeking a Consumer and Retail banker in London. Consumer, Retail and/or Healthcare experience accrued in a well-regarded investment bank or boutique…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 52000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.06,
+   "flags": [
+    "Requires previous deal experience (\"proven investment banking experience gained within the relevant industries\")",
     "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
    ],
    "pros": [],
@@ -8538,54 +8452,6 @@
    "reach": 0.06,
    "flags": [
     "Requires previous deal experience (\"3-4 years of investment banking work experience\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
-   ],
-   "pros": [],
-   "match": 3095,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Goodman Masson",
-   "category": "other",
-   "title": "Associate 3 to VP2 - Consumer (inc Consumer Health) & Retail investment banking",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Associate_3_to_VP2_-_Consumer_inc_Consumer_Health__Retail_investment_banking.id10564130",
-   "posted": "2026-12-01",
-   "department": "",
-   "description": "A tier 1 Consumer & Retail investment banking franchise is seeking a Consumer and Retail banker in London. Consumer, Retail and/or Healthcare experience accrued in a well-regarded investment bank or boutique is required. Broader Consumer and Retail experience and/or specific expe",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Bulge bracket",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investment banking",
-    "Transaction services",
-    "Valuations / restructuring"
-   ],
-   "workplace_type": "unknown",
-   "summary": "A tier 1 Consumer & Retail investment banking franchise is seeking a Consumer and Retail banker in London. Consumer, Retail and/or Healthcare experience accrued in a well-regarded investment bank or boutique…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 52000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.06,
-   "flags": [
-    "Requires previous deal experience (\"proven investment banking experience gained within the relevant industries\")",
     "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
    ],
    "pros": [],
@@ -9074,6 +8940,52 @@
    "source": "avature",
    "company": "Deloitte UK",
    "category": "big4",
+   "title": "Manager, Mergers and Acquisitions People",
+   "location": "London, Manchester",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Mergers-and-Acquisitions-People/24564",
+   "posted": "2026-08-10",
+   "department": "Strategy, Risk & Transactions Advisory",
+   "description": "article__content__view\"> Location London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 10-Aug-2026 Req # 24564 Job description Connect to your Industry Join the UK's leading M&A services business. The strength and depth o",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Transaction services"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "You will join the market leading M&A People team within the Strategy, Risk & Transactions Advisory. You will develop an impressive range of commercial consulting skills that will fast-track your career and…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 85000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.03,
+   "flags": [
+    "Requires previous deal experience (\"ers and teams degree qualified or equivalent experience connect to your business -…\")",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
+   ],
+   "pros": [
+    "Asks for audit - core to your 5 yrs of audit"
+   ],
+   "match": 2755,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
    "title": "Senior Manager, M&A People",
    "location": "London",
    "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Senior-Manager-M-A-People/25885",
@@ -9153,52 +9065,6 @@
    "reach": 0.03,
    "flags": [
     "Requires previous deal experience (\"bility ability to collaborate across broader teams and leverage the different teams to…\")",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Asks for audit - core to your 5 yrs of audit"
-   ],
-   "match": 2755,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "avature",
-   "company": "Deloitte UK",
-   "category": "big4",
-   "title": "Manager, Mergers and Acquisitions People",
-   "location": "London, Manchester",
-   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Mergers-and-Acquisitions-People/24564",
-   "posted": "2026-08-10",
-   "department": "Strategy, Risk & Transactions Advisory",
-   "description": "article__content__view\"> Location London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 10-Aug-2026 Req # 24564 Job description Connect to your Industry Join the UK's leading M&A services business. The strength and depth o",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deloitte UK",
-   "category_label": "Big 4",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A",
-    "Transaction services"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "You will join the market leading M&A People team within the Strategy, Risk & Transactions Advisory. You will develop an impressive range of commercial consulting skills that will fast-track your career and…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 85000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.03,
-   "flags": [
-    "Requires previous deal experience (\"ers and teams degree qualified or equivalent experience connect to your business -…\")",
     "Manager-level: a step up from Assistant Manager while changing field - a stretch"
    ],
    "pros": [
@@ -9790,50 +9656,6 @@
    "match": 2390,
    "deal_exp": null,
    "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Alvarez & Marsal",
-   "category": "mid_tier",
-   "title": "Director / Senior Director, Sale and Purchase Agreement (SPA), Transaction Advisory Group",
-   "location": "Birmingham, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-Birmingham-Director__Senior_Director_Sale_and_Purchase_Agreement_SPA_Transaction_Advisory_Group.id24467317",
-   "posted": "2026-07-02",
-   "department": "",
-   "description": "Description Director / Senior Director Sale and Purchase Agreement (SPA), Transaction Advisory Group London / Birmingham / Manchester / Leeds About Alvarez & Marsal Alvarez & Marsal (A&M) is a global consulting firm with entrepreneurial, action and results-oriented professionals ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": ""
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Mid-tier advisory",
-   "level": "exec",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "We take a hands-on approach to solving our clients' problems and assisting them in reaching their potential.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 102000.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.03,
-   "flags": [
-    "Advert text not read - check whether deal experience is required"
-   ],
-   "pros": [],
-   "match": 2341,
-   "deal_exp": null,
-   "advert_read": false
   },
   {
    "source": "efinancialcareers",
@@ -10936,6 +10758,115 @@
    "stale_since": "2026-12-01"
   },
   {
+   "source": "efinancialcareers",
+   "company": "Charlton Baker",
+   "category": "other",
+   "title": "M&A Manager (London or Bristol)",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-MA_Manager_London_or_Bristol.id25065639",
+   "posted": "2026-12-08",
+   "department": "",
+   "description": "Salary: £65k Bristol and £70-75k London Background • Run a portfolio of acquisitions from first offer to completion and handover, working directly with the CEO and Group Board. Charlton Baker is a fast-growing, private equity backed accountancy group, with 17 local firms acquired",
+   "salary_min": 65000.0,
+   "salary_max": 75000.0,
+   "salary_currency": null,
+   "salary_text": "£65k - £75k",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Transaction services",
+    "Private equity",
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "At least five years' relevant professional experience, including at least two years in transaction services, corporate finance, in-house M&A or corporate development.",
+   "currency": "GBP",
+   "base_pay": 70000,
+   "comp": 73500.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    65000.0,
+    75000.0
+   ],
+   "pay_all_in": false,
+   "reach": 0.02,
+   "flags": [
+    "Requires previous deal experience (\"at least five years' relevant professional experience, including at least two years in…\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
+   ],
+   "pros": [
+    "Asks for 5+ yrs (experience) - you have 5",
+    "Mentions ACA / a professional qualification - you hold the ACA",
+    "Excel-heavy"
+   ],
+   "match": 1815,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "Goodman Masson",
+   "category": "other",
+   "title": "M&A Analyst 2- Energy & Infrastructure Investment Banking",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-MA_Analyst_2-_Energy__Infrastructure_Investment_Banking.id11476256",
+   "posted": "2026-12-07",
+   "department": "",
+   "description": "A leading global investment bank is expanding their European Energy & Infra team in London and seeking someone at Analyst 2. This is a high profile, large, established and successful platform that centres on Renewables, Transition, P&U, BESS, broader Power generation across the r",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "High + bonus",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "entry",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Investment banking",
+    "Private equity",
+    "Finance",
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Experienced M&A Analyst with sector aligned investment banking accrued in a large IB, boutique or Big 4 M&A team. Prior Energy & Infra related experience and with an interest across Energy, Renewables, Infra",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 34000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.05,
+   "flags": [
+    "Requires previous deal experience (\"sactions: support the team in preparing ndas, mandate letters, prospectus, information…\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
+   ],
+   "pros": [
+    "Asks for big 4, accounting - core to your 5 yrs of audit"
+   ],
+   "match": 1795,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
    "source": "successfactors",
    "company": "EY",
    "category": "big4",
@@ -11380,6 +11311,54 @@
   },
   {
    "source": "efinancialcareers",
+   "company": "PER, Private Equity Recruitment",
+   "category": "other",
+   "title": "Investment Executive, Leading Mid-Market Private Equity, London, UK",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Executive_Leading_Mid-Market_Private_Equity_London_UK.id25053271",
+   "posted": "2026-12-03",
+   "department": "",
+   "description": "Investment Executive, Leading Mid-Market Private Equity, London, UK When you click apply, you will be redirected to the company’s website . Please ensure you have completed the company’s application process on their platform to fully apply. About our client We are working with a ",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "entry",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Private equity",
+    "Transaction services",
+    "PE portfolio / fund finance"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Investment Executive, Leading Mid-Market Private Equity, London, UK When you click apply, you will be redirected to the company’s website .",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 34000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.05,
+   "flags": [
+    "Requires previous deal experience (\"relevant experience in transaction services or corporate finance, typically around 2-6…\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
+   ],
+   "pros": [],
+   "match": 1632,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
    "company": "Goodman Masson",
    "category": "other",
    "title": "FIG M&A Analyst",
@@ -11726,6 +11705,52 @@
   },
   {
    "source": "efinancialcareers",
+   "company": "Aviva",
+   "category": "other",
+   "title": "Senior M&A Underwriter",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Senior_MA_Underwriter.id25048451",
+   "posted": "2026-12-02",
+   "department": "",
+   "description": "Senior M&A Underwriter This is a great job for someone who... is either an experienced M&A lawyer or M&A/Transactional Risk insurance underwriter and is looking to take the next step in their career. You enjoy building strong relationships, making commercial decisions, and workin",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "Senior M&A Underwriter This is a great job for someone who... is either an experienced M&A lawyer or M&A/Transactional Risk insurance underwriter and is looking to take the next step in their career.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 52000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.02,
+   "flags": [
+    "Requires previous deal experience (\"njoy building strong relationships, making commercial decisions, and working on complex…\")",
+    "Wants an established client book / origination record"
+   ],
+   "pros": [],
+   "match": 1219,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
    "company": "LH Partners",
    "category": "other",
    "title": "VP Business Analyst / Project Manager - Finance Change - Global Corporate and Investment Bank - Competitive Salary + Bonus + Full Benefits - London (with hybrid working)",
@@ -11964,110 +11989,6 @@
    "advert_read": true
   },
   {
-   "source": "efinancialcareers",
-   "company": "MHA",
-   "category": "other",
-   "title": "Corporate Finance Analyst ACA (Graduate Scheme)- September 2027 Start",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Corporate_Finance_Analyst_ACA_Graduate_Scheme-_September_2027_Start.id25021324",
-   "posted": "2026-11-21",
-   "department": "",
-   "description": "Corporate Finance Analyst ACA (Graduate Scheme)- September 2027 Start Location: London Application deadline: 11th of January 2027 (Applications will only be reviewed once the deadline has passed) Entry requirements: Achieved or predicted 2:1 degree or above and at least 112 UCAS ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "entry",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A",
-    "Finance"
-   ],
-   "workplace_type": "remote",
-   "summary": "Corporate Finance Analyst ACA (Graduate Scheme)- September 2027 Start Location: London Application deadline: 11th of January 2027 (Applications will only be reviewed once the deadline has passed) Entry…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 34000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.03,
-   "flags": [
-    "Graduate programme - you'd restart at graduate grade and pay",
-    "Requires previous deal experience (\"as a corporate finance analyst, you'll experience the power of collaboration as you work…\")",
-    "Asks for a 2:1 degree - check your class meets it",
-    "Screens on A-level / UCAS grades - check yours meet it"
-   ],
-   "pros": [
-    "Wants a qualified accountant - you're ICAEW ACA qualified",
-    "Asks for accountancy - core to your 5 yrs of audit"
-   ],
-   "match": 948,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Taylor Root",
-   "category": "other",
-   "title": "Business Integrity & Due Diligence Manager",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Business_Integrity__Due_Diligence_Manager.id25055786",
-   "posted": "2026-12-04",
-   "department": "",
-   "description": "Business Integrity & Due Diligence Manager Business Integrity & Due Diligence Manager London or Nairobi We're working with an international investment organisation looking to appoint a Business Integrity Manager to join its global Legal and Business Integrity function. This is a ",
-   "salary_min": 80000.0,
-   "salary_max": 80000.0,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Business Integrity & Due Diligence Manager Business Integrity & Due Diligence Manager London or Nairobi We're working with an international investment organisation looking to appoint a Business Integrity…",
-   "currency": "GBP",
-   "base_pay": 80000,
-   "comp": 84000.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    80000.0,
-    80000.0
-   ],
-   "pay_all_in": false,
-   "reach": 0.01,
-   "flags": [
-    "Requires previous deal experience (\"experience conducting complex due diligence and investigations\")",
-    "Asks for 5+ years' experience (financial crime, business integrity, compliance or a…) - you have 5",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Wants a qualified accountant - you're ICAEW ACA qualified"
-   ],
-   "match": 852,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
    "source": "workable",
    "company": "Interpath Advisory",
    "category": "mid_tier",
@@ -12206,57 +12127,6 @@
    "advert_read": true
   },
   {
-   "source": "efinancialcareers",
-   "company": "Simmons & Simmons LLP",
-   "category": "other",
-   "title": "Supervising Associate - Private Equity",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Supervising_Associate_-_Private_Equity.id24976132",
-   "posted": "2026-11-06",
-   "department": "",
-   "description": "Supervising Associate - Private Equity Our international Corporate practice operates across the firm's network of offices in Europe, the Middle East and Asia. Our clients encompass leading private equity sponsors, asset managers, investment funds, national and multinational corpo",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity",
-    "Corporate finance / M&A",
-    "PE portfolio / fund finance"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "You will work closely with colleagues across the UK and our international offices, collaborating within a collegiate and well-integrated private equity team.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 52000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.01,
-   "flags": [
-    "Requires previous deal experience (\"you are a qualified lawyer with 3-5 years' pqe and strong experience advising on private…\")",
-    "Asks for 3+ years post-qualification - you qualified in 2026 (about 0.9 yrs PQE)"
-   ],
-   "pros": [
-    "Wants a qualified accountant - you're ICAEW ACA qualified",
-    "Excel-heavy"
-   ],
-   "match": 701,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
    "source": "workday",
    "company": "Grant Thornton UK",
    "category": "mid_tier",
@@ -12304,59 +12174,6 @@
    "deal_exp": null,
    "advert_read": true,
    "stale_since": "2026-12-01"
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Metis Search",
-   "category": "other",
-   "title": "French speaking | Investment Banking M&A Generalist Analyst & Associate",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-French_speaking__Investment_Banking_MA_Generalist_Analyst__Associate.id25010694",
-   "posted": "2026-12-06",
-   "department": "",
-   "description": "A well-established European investment banking platform is looking to appoint a French-speaking Analyst and Associate into their growing Generalist M&A team in London. The platform is recognised for delivering high-quality advice across the UK mid-market, on a broad range of tran",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A",
-    "Investment banking",
-    "Finance",
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "A well-established European investment banking platform is looking to appoint a French-speaking Analyst and Associate into their growing Generalist M&A team in London.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 52000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.01,
-   "flags": [
-    "Requires previous deal experience (\"1-4 years experience in investment banking\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
-    "Needs fluent French"
-   ],
-   "pros": [
-    "Mentions ACA / a professional qualification - you hold the ACA",
-    "Excel-heavy"
-   ],
-   "match": 619,
-   "deal_exp": "required",
-   "advert_read": true
   },
   {
    "source": "workday",
@@ -12591,7 +12408,8 @@
    "pros": [],
    "match": 306,
    "deal_exp": null,
-   "advert_read": false
+   "advert_read": false,
+   "stale_since": "2026-12-07"
   },
   {
    "source": "kpmg",
