@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T21:42:55Z",
- "seconds": 1559,
+ "generated_at": "2026-12-11T22:46:10Z",
+ "seconds": 1568,
  "sources": [
   {
    "source": "Adzuna",
@@ -72,31 +72,31 @@
    "source": "Evelyn Partners",
    "kind": "smartrecruiters",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "source": "Evercore",
    "kind": "oleeo",
    "ok": true,
-   "count": 40
+   "count": 41
   },
   {
    "source": "FRP Advisory",
    "kind": "smartrecruiters",
    "ok": true,
-   "count": 42
+   "count": 43
   },
   {
    "source": "General Atlantic",
    "kind": "greenhouse",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "source": "Goldman Sachs",
    "kind": "goldman",
    "ok": true,
-   "count": 427
+   "count": 417
   },
   {
    "source": "Grant Thornton UK",
@@ -132,7 +132,7 @@
    "source": "J.P. Morgan",
    "kind": "oracle",
    "ok": true,
-   "count": 341
+   "count": 348
   },
   {
    "source": "Jefferies",
@@ -144,19 +144,19 @@
    "source": "KPMG UK",
    "kind": "kpmg",
    "ok": true,
-   "count": 224
+   "count": 225
   },
   {
    "source": "Lazard",
    "kind": "oracle",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "source": "Lincoln International",
    "kind": "greenhouse",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "source": "Lloyds Banking Group",
@@ -211,7 +211,7 @@
    "source": "Teneo",
    "kind": "greenhouse",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "source": "William Blair",
@@ -223,10 +223,10 @@
    "source": "eFinancialCareers",
    "kind": "efc",
    "ok": true,
-   "count": 273
+   "count": 275
   }
  ],
- "total_seen": 987,
+ "total_seen": 985,
  "jobs": [
   {
    "source": "greenhouse",
@@ -277,7 +277,7 @@
    "title": "Fund Accountant – Global Private Equity Firm - Up to £110k TC",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Fund_Accountant_%E2%80%93_Global_Private_Equity_Firm_-_Up_to_%C2%A3110k_TC.id24794045",
-   "posted": "2026-12-04",
+   "posted": "2026-12-11",
    "department": "",
    "description": "Mondrian Alpha are working with a Global Private Equity firm, they have had strong fundraising and growth, (with several new funds launching in the next year) and hence are looking to hire a Fund Accountant for their fund finance team in London. The role sits within a dedicated f",
    "salary_min": 75000.0,
@@ -797,52 +797,6 @@
    "match": 38374,
    "deal_exp": "open",
    "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Verition Group LLC",
-   "category": "hedge_fund",
-   "title": "Portfolio Finance Associate",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Portfolio_Finance_Associate.id25018294",
-   "posted": "2026-11-20",
-   "department": "",
-   "description": "Firm Overview Verition Fund Management LLC (\"Verition\") is a multi-strategy, multi-manager hedge fund founded in 2008. Verition focuses on global investment strategies including Fixed Income & Macro, Event & Multi-Asset RV, Equity L/S & Capital Markets, and Quantitative Trading. ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": ""
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Hedge fund",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 0.8,
-   "tracks": [
-    "PE portfolio / fund finance",
-    "Finance"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Working closely with Portfolio Managers, the team executes securities financin",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 170000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.26,
-   "flags": [
-    "Advert text not read - check whether deal experience is required",
-    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
-   ],
-   "pros": [],
-   "match": 38076,
-   "deal_exp": null,
-   "advert_read": false
   },
   {
    "source": "goldman",
@@ -1553,54 +1507,6 @@
    "advert_read": true
   },
   {
-   "source": "efinancialcareers",
-   "company": "twentyAI",
-   "category": "other",
-   "title": "Interim FP&A Specialist | Private Equity - 3 months initial contract",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Interim_FPA_Specialist__Private_Equity_-_3_months_initial_contract.id25007208",
-   "posted": "2026-11-17",
-   "department": "",
-   "description": "Interim FP&A Specialist | Private Equity London | Immediate Start | Outside IR35 Contract We are supporting a leading Private Equity firm looking to appoint an experienced Interim FP&A Specialist to build and establish its financial planning and analysis capabilities from the gro",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Outside IR35 Dayrate Contract",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity",
-    "PE portfolio / fund finance"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Interim FP&A Specialist | Private Equity London | Immediate Start | Outside IR35 Contract We are supporting a leading Private Equity firm looking to appoint an experienced Interim FP&A Specialist to build and…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 48000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.52,
-   "flags": [
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
-   ],
-   "pros": [
-    "Asks for financial reporting - core to your 5 yrs of audit"
-   ],
-   "match": 24998,
-   "deal_exp": null,
-   "advert_read": true
-  },
-  {
    "source": "kpmg",
    "company": "KPMG UK",
    "category": "big4",
@@ -1692,6 +1598,55 @@
    "match": 24990,
    "deal_exp": null,
    "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "Options Group",
+   "category": "other",
+   "title": "Investment Manager (m/f/d) - Private Equity",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Manager_mfd_-_Private_Equity.id25010760",
+   "posted": "2026-11-18",
+   "department": "",
+   "description": "About the Role We are seeking a highly motivated and commercially driven Investment Manager – Private Equity to join our client's London-based investment team. This is an exciting opportunity to play a key role in originating, executing, and managing private equity investments ac",
+   "salary_min": 210000.0,
+   "salary_max": 240000.0,
+   "salary_currency": null,
+   "salary_text": "140k - 160k fix + 50% bonus + Carry",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Private equity"
+   ],
+   "workplace_type": "unknown",
+   "summary": "The ideal candidate will have 6–9 years of relevant experience within private equity, investment banking, or a related field, and a strong track record of evaluating and executing transactio",
+   "currency": "GBP",
+   "base_pay": 225000,
+   "comp": 236200.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    210000.0,
+    240000.0
+   ],
+   "pay_all_in": false,
+   "reach": 0.1,
+   "flags": [
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
+    "Advert text not read - check whether deal experience is required",
+    "IB / PE associate roles nearly always ask for prior deal experience - check the advert"
+   ],
+   "pros": [],
+   "match": 24600,
+   "deal_exp": null,
+   "advert_read": false
   },
   {
    "source": "efinancialcareers",
@@ -2237,52 +2192,6 @@
    ],
    "workplace_type": "hybrid",
    "summary": "The Sales and Marketing team are now looking to recruit a Markets Activation Senior Manager, aligned to Deals, based in London Baker Street office.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 75000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.24,
-   "flags": [
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [],
-   "match": 19294,
-   "deal_exp": null,
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "GIC Private Limited",
-   "category": "other",
-   "title": "AVP, Transaction Management, Private Equity (2-Year Contract)",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-AVP_Transaction_Management_Private_Equity_2-Year_Contract.id24555905",
-   "posted": "2026-10-17",
-   "department": "",
-   "description": "GIC is one of the world's largest sovereign wealth funds. With over 2,000 employees across 11 offices around the world, we invest in more than 40 countries globally across asset classes and businesses. Working at GIC gives you exposure to an extraordinary network of the world's i",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity",
-    "Transaction services"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "The Investment Services and Transaction Management team leverages data and emerging technology to provide investment services and transaction management services to the Private Equity investment teams globally.",
    "currency": "GBP",
    "base_pay": null,
    "comp": 75000,
@@ -3134,6 +3043,143 @@
   },
   {
    "source": "efinancialcareers",
+   "company": "Boston Consulting Group",
+   "category": "other",
+   "title": "AI Tech Consultant - Private Equity / M&A - London | BCG Platinion",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-AI_Tech_Consultant_-_Private_Equity__MA_-_London__BCG_Platinion.id24885244",
+   "posted": "2026-10-13",
+   "department": "",
+   "description": "Who We Are Boston Consulting Group partners with leaders in business and society to tackle their most important challenges and capture their greatest opportunities. BCG was the pioneer in business strategy when it was founded in 1963. Today, we work closely with clients to embrac",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Private equity"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Who We Are Boston Consulting Group partners with leaders in business and society to tackle their most important challenges and capture their greatest opportunities.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 52000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.26,
+   "flags": [
+    "Advert text not read - check whether deal experience is required",
+    "IB / PE associate roles nearly always ask for prior deal experience - check the advert"
+   ],
+   "pros": [],
+   "match": 13702,
+   "deal_exp": null,
+   "advert_read": false
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "twentyAI",
+   "category": "other",
+   "title": "Interim FP&A Specialist | Private Equity - 3 months initial contract",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Interim_FPA_Specialist__Private_Equity_-_3_months_initial_contract.id25007208",
+   "posted": "2026-11-17",
+   "department": "",
+   "description": "Interim FP&A Specialist | Private Equity London | Immediate Start | Outside IR35 Contract We are supporting a leading Private Equity firm looking to appoint an experienced Interim FP&A Specialist to build and establish its financial planning and analysis capabilities from the gro",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Outside IR35 Dayrate Contract",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Private equity",
+    "PE portfolio / fund finance"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Interim FP&A Specialist | Private Equity London | Immediate Start | Outside IR35 Contract We are supporting a leading Private Equity firm looking to appoint an experienced Interim FP&A Specialist to build and…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 48000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.26,
+   "flags": [
+    "Advert text not read - check whether deal experience is required",
+    "IB / PE associate roles nearly always ask for prior deal experience - check the advert"
+   ],
+   "pros": [],
+   "match": 12648,
+   "deal_exp": null,
+   "advert_read": false
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "Linklaters LLP",
+   "category": "other",
+   "title": "BD Senior Advisor, Private Equity (FTC)",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-BD_Senior_Advisor_Private_Equity_FTC.id24968433",
+   "posted": "2026-11-04",
+   "department": "",
+   "description": "About us: Linklaters is a global law firm, providing legal services in 20 countries and through 30 offices. Linklaters is a people business. Being best in class in the eyes of our clients means that our people must be exceptional. We look not only for brilliant minds, but for peo",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Private equity"
+   ],
+   "workplace_type": "unknown",
+   "summary": "We look not only for brilliant minds, but for people who will thrive in our environment: people who love working collaboratively and demonstrate the innovative, efficient, agile, entrepreneurial, and…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 48000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.26,
+   "flags": [
+    "Advert text not read - check whether deal experience is required",
+    "IB / PE associate roles nearly always ask for prior deal experience - check the advert"
+   ],
+   "pros": [],
+   "match": 12648,
+   "deal_exp": null,
+   "advert_read": false
+  },
+  {
+   "source": "efinancialcareers",
    "company": "PER, Private Equity Recruitment",
    "category": "other",
    "title": "Experienced Investment Associate, Leading Mid-Market Fund, London, UK",
@@ -3174,54 +3220,6 @@
    ],
    "pros": [],
    "match": 12648,
-   "deal_exp": null,
-   "advert_read": false
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "abrdn plc",
-   "category": "asset_manager",
-   "title": "Investment Manager, Fund Finance",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Manager_Fund_Finance.id25038066",
-   "posted": "2026-11-27",
-   "department": "",
-   "description": "Job Description Aberdeen Group plc is one of Europe's largest investment companies, and we are built on a long-standing culture of caring about the future and making a positive impact. Together we invest for a better future. We do it to make a difference to the lives of our clien",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": ""
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Asset manager / markets infra",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity",
-    "PE portfolio / fund finance",
-    "Finance"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Aberdeen Group plc is one of Europe's largest investment companies, and we are built on a long-standing culture of caring about the future and making a positive impact.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 120000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.1,
-   "flags": [
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
-    "Advert text not read - check whether deal experience is required",
-    "IB / PE associate roles nearly always ask for prior deal experience - check the advert"
-   ],
-   "pros": [],
-   "match": 12495,
    "deal_exp": null,
    "advert_read": false
   },
@@ -3441,6 +3439,59 @@
    ],
    "workplace_type": "unknown",
    "summary": "Category Location CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker) Global Advisory Analyst/Executive/Investment Analyst Full time London United Kingdom Share Article…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 165000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.06,
+   "flags": [
+    "Needs fluent Greek",
+    "Asks for a 2:1 degree - check your class meets it",
+    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
+   ],
+   "pros": [
+    "Excel-heavy"
+   ],
+   "match": 10230,
+   "deal_exp": null,
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "Rothschild & Co",
+   "category": "boutique",
+   "title": "CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker)",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-CEE_Investment_Banking_Senior_AnalystAssociate_LDN__Global_Advisory_Greek_Speaker.id25074807",
+   "posted": "2026-12-11",
+   "department": "",
+   "description": "CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker) About Us Rothschild & Co is a leading global financial services group with seven generations of family control and a history of over 200 years at the centre of the world's financial markets. O",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "IB boutique / advisory",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Investment banking",
+    "Finance",
+    "Transaction services",
+    "Corporate finance / M&A",
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "unknown",
+   "summary": "At least two-three years of previous experience gained in a similar role in another financial advisory or investment banking role",
    "currency": "GBP",
    "base_pay": null,
    "comp": 165000,
@@ -3787,6 +3838,52 @@
   },
   {
    "source": "efinancialcareers",
+   "company": "GIC Private Limited",
+   "category": "other",
+   "title": "AVP, Transaction Management, Private Equity (2-Year Contract)",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-AVP_Transaction_Management_Private_Equity_2-Year_Contract.id24555905",
+   "posted": "2026-10-17",
+   "department": "",
+   "description": "GIC is one of the world's largest sovereign wealth funds. With over 2,000 employees across 11 offices around the world, we invest in more than 40 countries globally across asset classes and businesses. Working at GIC gives you exposure to an extraordinary network of the world's i",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Private equity"
+   ],
+   "workplace_type": "unknown",
+   "summary": "The Investment Services and Transaction Management tea",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 68000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.1,
+   "flags": [
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
+    "Advert text not read - check whether deal experience is required",
+    "IB / PE associate roles nearly always ask for prior deal experience - check the advert"
+   ],
+   "pros": [],
+   "match": 7080,
+   "deal_exp": null,
+   "advert_read": false
+  },
+  {
+   "source": "efinancialcareers",
    "company": "DWS Group",
    "category": "other",
    "title": "Infrastructure Investment Manager - private equity",
@@ -3862,6 +3959,54 @@
    ],
    "workplace_type": "unknown",
    "summary": "Employer: Deutsche Asset Management Title: Fund CFO Specialist - Assistant Vice President Location : London About Deutsche Asset Management Today, markets face a whole new set of pressures - but also a whole…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 68000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.1,
+   "flags": [
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
+    "Advert text not read - check whether deal experience is required",
+    "IB / PE associate roles nearly always ask for prior deal experience - check the advert"
+   ],
+   "pros": [],
+   "match": 7080,
+   "deal_exp": null,
+   "advert_read": false
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "LegalAndGeneral",
+   "category": "other",
+   "title": "Fund Finance Manager - Private Markets",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Fund_Finance_Manager_-_Private_Markets.id25074754",
+   "posted": "2026-12-11",
+   "department": "",
+   "description": "Company Description Legal & General (L&G) is a leading UK financial services group and major global investor. We've been safeguarding people's financial futures since 1836, and strive to build a better society, while improving the lives of our customers and creating value for sha",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Private equity",
+    "PE portfolio / fund finance",
+    "Finance"
+   ],
+   "workplace_type": "unknown",
+   "summary": "We've been safeguarding people's financial futures since 1836, and strive to build a better society, while improving the lives of our customers and creating value for shareholders.",
    "currency": "GBP",
    "base_pay": null,
    "comp": 68000,
@@ -4076,6 +4221,55 @@
    ],
    "match": 6494,
    "deal_exp": null,
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "Carnegie Consulting",
+   "category": "other",
+   "title": "Investment Associate - Private Equity Secondaries",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Associate_-_Private_Equity_Secondaries.id25075747",
+   "posted": "2026-12-11",
+   "department": "",
+   "description": "An established global private markets investment firm is looking to hire an Associate into its EMEA Secondary Investment Team in London. This is a high impact opportunity offering hands-on exposure across the full investment lifecycle within a collaborative, high performing platf",
+   "salary_min": 97500.0,
+   "salary_max": 98500.0,
+   "salary_currency": null,
+   "salary_text": "GBP97500 - GBP98500 per annum + Bonus",
+   "workplace": null,
+   "extra": {
+    "closes": "2027-01-08",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Private equity"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "Evaluate private equity secondary investment opportunities across sectors. Build and review detailed financial models",
+   "currency": "GBP",
+   "base_pay": 98000,
+   "comp": 102900.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    97500.0,
+    98500.0
+   ],
+   "pay_all_in": false,
+   "reach": 0.06,
+   "flags": [
+    "Requires previous deal experience (\"2 to 4 years experience in investment banking or private equity\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
+   ],
+   "pros": [],
+   "match": 6431,
+   "deal_exp": "required",
    "advert_read": true
   },
   {
@@ -4507,61 +4701,6 @@
    "pros": [],
    "match": 5788,
    "deal_exp": null,
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Options Group",
-   "category": "other",
-   "title": "Investment Manager (m/f/d) - Private Equity",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Manager_mfd_-_Private_Equity.id25010760",
-   "posted": "2026-11-18",
-   "department": "",
-   "description": "About the Role We are seeking a highly motivated and commercially driven Investment Manager – Private Equity to join our client's London-based investment team. This is an exciting opportunity to play a key role in originating, executing, and managing private equity investments ac",
-   "salary_min": 210000.0,
-   "salary_max": 240000.0,
-   "salary_currency": null,
-   "salary_text": "140k - 160k fix + 50% bonus + Carry",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity",
-    "Transaction services",
-    "Corporate finance / M&A",
-    "Investment banking",
-    "PE portfolio / fund finance",
-    "Valuations / restructuring"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Lead evaluation and execution of private equity investments, including deal sourcing, financial analysis, due diligence, and structuring",
-   "currency": "GBP",
-   "base_pay": 225000,
-   "comp": 236200.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    210000.0,
-    240000.0
-   ],
-   "pay_all_in": false,
-   "reach": 0.02,
-   "flags": [
-    "Requires previous deal experience (\"the ideal candidate will have 6–9 years of relevant experience within private equity…\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [],
-   "match": 5557,
-   "deal_exp": "required",
    "advert_read": true
   },
   {
@@ -5088,6 +5227,57 @@
    "advert_read": true
   },
   {
+   "source": "efinancialcareers",
+   "company": "Deutsche Bank",
+   "category": "bulge_bracket",
+   "title": "CEEMEA (Emerging Markets) Investment Banking Associate",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-CEEMEA_Emerging_Markets_Investment_Banking_Associate.id25074621",
+   "posted": "2026-12-11",
+   "department": "",
+   "description": "CEEMEA (Emerging Markets) Investment Banking Associate Job Description: Job Title: Central and Eastern Europe, the Middle East, and Africa (CEEMEA) Investment Banking Associate Location: London Corporate Title: Associate Deutsche Bank's Investment Banking and Capital Markets (IBC",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Investment banking",
+    "Corporate finance / M&A",
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "As an Associate within the CEEMEA Investment Banking team, you will play an important role in the origination and execution of advisory and capital markets transactions, with a particular focus on clients and…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 160000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.03,
+   "flags": [
+    "Requires previous deal experience (\"relevant experience in investment banking, corporate finance, m&a advisory, capital…\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
+    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
+   ],
+   "pros": [
+    "Excel-heavy"
+   ],
+   "match": 5000,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
    "source": "goldman",
    "company": "Goldman Sachs",
    "category": "bulge_bracket",
@@ -5465,6 +5655,56 @@
    "advert_read": true
   },
   {
+   "source": "efinancialcareers",
+   "company": "Deutsche Bank",
+   "category": "bulge_bracket",
+   "title": "Transaction Lead, Transaction Advisory",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Transaction_Lead_Transaction_Advisory.id25074659",
+   "posted": "2026-12-11",
+   "department": "",
+   "description": "Transaction Lead, Transaction Advisory Job Description: Job title: Transaction Lead, Transaction Advisory Location: London Corporate title: Vice President You will operate in the Transaction Advisory function (a part of Transactions Policy and Advisory Group -TPAG) which is ultim",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Investment bank",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Transaction services"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "Transaction Lead, Transaction Advisory Job Description: Job title: Transaction Lead, Transaction Advisory Location: London Corporate title: Vice President You will operate in the Transaction Advisory function…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 260000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.02,
+   "flags": [
+    "Requires previous deal experience (\"ience within investment bank or financial services, with exposure to complex financial…\")",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
+    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
+   ],
+   "pros": [
+    "Asks for ifrs, accounting - core to your 5 yrs of audit",
+    "Excel-heavy"
+   ],
+   "match": 4414,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
    "source": "greenhouse",
    "company": "Teneo",
    "category": "mid_tier",
@@ -5561,6 +5801,61 @@
     "Asks for financial statements, accounting principles - core to your 5 yrs of audit"
    ],
    "match": 4256,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "Selby Jennings",
+   "category": "other",
+   "title": "Vice President, Infra Investment Banking, Bulge Bracket",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Vice_President_Infra_Investment_Banking_Bulge_Bracket.id25075085",
+   "posted": "2026-12-11",
+   "department": "",
+   "description": "Vice President, Infrastructure M&A Location: London, United Kingdom Sector: Investment Banking | Infrastructure & Energy Transition Seniority: Vice President Firm: Leading Global Investment Bank The Opportunity We are partnering with a leading global investment bank seeking to ap",
+   "salary_min": 160000.0,
+   "salary_max": 180000.0,
+   "salary_currency": null,
+   "salary_text": "Negotiable",
+   "workplace": null,
+   "extra": {
+    "closes": "2027-01-10",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Investment banking",
+    "Transaction services",
+    "Corporate finance / M&A",
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Vice President, Infrastructure M&A Location: London, United Kingdom Sector: Investment Banking | Infrastructure & Energy Transition Seniority: Vice President Firm: Leading Global Investment Bank The…",
+   "currency": "GBP",
+   "base_pay": 170000,
+   "comp": 178500.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    160000.0,
+    180000.0
+   ],
+   "pay_all_in": false,
+   "reach": 0.02,
+   "flags": [
+    "Requires previous deal experience (\"sector expertise: demonstrable experience executing infrastructure m&a transactions…\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
+   ],
+   "pros": [
+    "Wants people management - you run audit teams as an Assistant Manager"
+   ],
+   "match": 4198,
    "deal_exp": "required",
    "advert_read": true
   },
@@ -5909,54 +6204,6 @@
    ],
    "match": 3969,
    "deal_exp": null,
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Linklaters LLP",
-   "category": "other",
-   "title": "BD Senior Advisor, Private Equity (FTC)",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-BD_Senior_Advisor_Private_Equity_FTC.id24968433",
-   "posted": "2026-11-04",
-   "department": "",
-   "description": "BD Senior Advisor, Private Equity (FTC) About us: Linklaters is a global law firm, providing legal services in 20 countries and through 30 offices. Linklaters is a people business. Being best in class in the eyes of our clients means that our people must be exceptional. We look n",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "We are looking for a BD Senior Advisor, Private Equity to join our Business Development and Marketing function on a six-month fixed-term contract.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 48000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.08,
-   "flags": [
-    "Requires previous deal experience (\"proven business development experience within private equity, ideally gained within a…\")"
-   ],
-   "pros": [
-    "Wants people management - you run audit teams as an Assistant Manager",
-    "Asks for assurance - core to your 5 yrs of audit"
-   ],
-   "match": 3937,
-   "deal_exp": "required",
    "advert_read": true
   },
   {
@@ -6338,57 +6585,12 @@
   },
   {
    "source": "efinancialcareers",
-   "company": "Aon Corporation",
-   "category": "other",
-   "title": "Director - Climate Risk Transaction Advisory Services",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Director_-_Climate_Risk_Transaction_Advisory_Services.id25052392",
-   "posted": "2026-12-03",
-   "department": "",
-   "description": "Director - Climate Risk Transaction Advisory Services Director - Climate Risk Transaction Advisory Services - London, UK Do you have significant experience in climate risk or sustainability advisory and a passion for helping investors understand how physical climate risks can aff",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "exec",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Transaction services",
-    "Corporate finance / M&A",
-    "Private equity"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "How this opportunity is different This is an opportunity to play a key role in driving the continued growth of Aon's Climate Risk and broader Sustainability Transaction Advisory Services.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 120000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.03,
-   "flags": [],
-   "pros": [],
-   "match": 3780,
-   "deal_exp": null,
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
    "company": "Selby Jennings",
    "category": "other",
    "title": "Vice President, Energy Investment Banking M&A, London",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Vice_President_Energy_Investment_Banking_MA_London.id25027091",
-   "posted": "2026-12-05",
+   "posted": "2026-12-11",
    "department": "",
    "description": "Vice President, Investment Banking, Energy Location: London A leading global investment bank is looking to hire a Vice President into its London Energy Investment Banking team, with a particular focus on the Oil & Gas sector. This is an opportunity to join an established Energy f",
    "salary_min": 140000.0,
@@ -7280,6 +7482,51 @@
    "advert_read": false
   },
   {
+   "source": "efinancialcareers",
+   "company": "Goodman Masson",
+   "category": "other",
+   "title": "Business Services M&A, Director - global mid-market M&A franchise",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Business_Services_MA_Director_-_global_mid-market_MA_franchise.id23210295",
+   "posted": "2026-12-01",
+   "department": "",
+   "description": "Role & responsibilities Deal origination: Helping drive deal flow, using a network of relevant and high-level contacts to help originate both buy and sell-side mandates Lead efficient execution delivery Business development Help develop, coach and motivate an experienced team You",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "exec",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Transaction services"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Role & responsibilities Deal origination: Helping drive deal flow, using a network of relevant and high-level contacts to help originate both buy and sell-side mandates Lead efficient execution delivery…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 120000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.03,
+   "flags": [
+    "Advert text not read - check whether deal experience is required"
+   ],
+   "pros": [],
+   "match": 3060,
+   "deal_exp": null,
+   "advert_read": false
+  },
+  {
    "source": "successfactors",
    "company": "EY",
    "category": "big4",
@@ -7424,53 +7671,6 @@
    "match": 2960,
    "deal_exp": "required",
    "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Bruin Financial",
-   "category": "other",
-   "title": "Director Corporate Development",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Director_Corporate_Development.id24998189",
-   "posted": "2026-11-14",
-   "department": "",
-   "description": "A well-established UK professional services group, recognised for its advisory and consulting work across financial services, is appointing a Director of Corporate Development to its lending advisory practice. The practice works between lenders and their investors, providing inde",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "£100,000 - £120,000/annum",
-   "workplace": null,
-   "extra": {
-    "closes": ""
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "exec",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A"
-   ],
-   "workplace_type": "unknown",
-   "summary": "A well-established UK professional services group, recognised for its advisory and consulting work across financial services, is appointing a Director of Corporate Development to its lending advisory practice.",
-   "currency": "GBP",
-   "base_pay": 110000,
-   "comp": 115500.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    100000.0,
-    120000.0
-   ],
-   "pay_all_in": false,
-   "reach": 0.03,
-   "flags": [
-    "Advert text not read - check whether deal experience is required"
-   ],
-   "pros": [],
-   "match": 2945,
-   "deal_exp": null,
-   "advert_read": false
   },
   {
    "source": "efinancialcareers",
@@ -7716,52 +7916,6 @@
    "source": "avature",
    "company": "Deloitte UK",
    "category": "big4",
-   "title": "Senior Manager, M&A People",
-   "location": "London",
-   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Senior-Manager-M-A-People/25885",
-   "posted": "2026-11-25",
-   "department": "Strategy, Risk & Transactions Advisory",
-   "description": "article__content__view\"> Location London Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 25-Nov-2026 Req # 25885 Job description Connect to your Industry Join the UK's leading M&A services business. The strength and depth of Deloitte o",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deloitte UK",
-   "category_label": "Big 4",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A",
-    "Transaction services"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "You will join the market leading M&A People team within the Strategy, Risk & Transactions Advisory. Our team is a growing group of M&A People specialists with a wide range of experience including HR…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 85000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.03,
-   "flags": [
-    "Requires previous deal experience (\"elivery risks degree qualified or equivalent experience connect to your business -…\")",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Asks for audit - core to your 5 yrs of audit"
-   ],
-   "match": 2755,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "avature",
-   "company": "Deloitte UK",
-   "category": "big4",
    "title": "Assistant Director, M&A People",
    "location": "London, Manchester",
    "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-People/25837",
@@ -7795,6 +7949,52 @@
    "reach": 0.03,
    "flags": [
     "Requires previous deal experience (\"bility ability to collaborate across broader teams and leverage the different teams to…\")",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
+   ],
+   "pros": [
+    "Asks for audit - core to your 5 yrs of audit"
+   ],
+   "match": 2755,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
+   "title": "Senior Manager, M&A People",
+   "location": "London",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Senior-Manager-M-A-People/25885",
+   "posted": "2026-11-25",
+   "department": "Strategy, Risk & Transactions Advisory",
+   "description": "article__content__view\"> Location London Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 25-Nov-2026 Req # 25885 Job description Connect to your Industry Join the UK's leading M&A services business. The strength and depth of Deloitte o",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Transaction services"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "You will join the market leading M&A People team within the Strategy, Risk & Transactions Advisory. Our team is a growing group of M&A People specialists with a wide range of experience including HR…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 85000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.03,
+   "flags": [
+    "Requires previous deal experience (\"elivery risks degree qualified or equivalent experience connect to your business -…\")",
     "Manager-level: a step up from Assistant Manager while changing field - a stretch"
    ],
    "pros": [
@@ -8235,6 +8435,54 @@
    "advert_read": true
   },
   {
+   "source": "successfactors",
+   "company": "EY",
+   "category": "big4",
+   "title": "Manager - Lead Advisory & Restructuring, Financial Services- EY-Parthenon, London",
+   "location": "London, United Kingdom, E14 5EY",
+   "url": "https://careers.ey.com/ey/job/London-Manager-Lead-Advisory-&amp;-Restructuring%2C-Financial-Services-EY-Parthenon%2C-London-E14-5EY/1454880133/",
+   "posted": "",
+   "department": "",
+   "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. Manager – Lead Advisory & Restructuring, Financi",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "EY",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Transaction services",
+    "Corporate finance / M&A",
+    "Valuations / restructuring",
+    "Finance"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Our approach brings together sector knowledge, independent advice, rigorous analysis and hands-on execution We are seeking a versatile lead advisory professional to join our Financial Services Lead Advisory…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 85000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.03,
+   "flags": [
+    "Requires previous deal experience (\"skills and attributes for success 3-5 years of relevant experience, primarily in a debt…\")",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
+   ],
+   "pros": [
+    "Asks for big four - core to your 5 yrs of audit"
+   ],
+   "match": 2624,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
    "source": "efinancialcareers",
    "company": "Unity Advisory",
    "category": "mid_tier",
@@ -8440,7 +8688,7 @@
    "title": "Fund Controller - Private Equity Firm - 15 month FTC",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Fund_Controller_-_Private_Equity_Firm_-_15_month_FTC.id24930485",
-   "posted": "2026-12-04",
+   "posted": "2026-12-11",
    "department": "",
    "description": "Mondrian Alpha are partnering with a private equity firm looking to hire a Fund Controller into their Finance team for a 15-month FTC. This is a broad fund accounting role with exposure across a multi-strategy platform and a range of fund structures. The successful candidate will",
    "salary_min": null,
@@ -8481,55 +8729,6 @@
    ],
    "match": 2390,
    "deal_exp": null,
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Boston Consulting Group",
-   "category": "other",
-   "title": "AI Tech Consultant - Private Equity / M&A - London | BCG Platinion",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-AI_Tech_Consultant_-_Private_Equity__MA_-_London__BCG_Platinion.id24885244",
-   "posted": "2026-10-13",
-   "department": "",
-   "description": "AI Tech Consultant - Private Equity / M&A - London | BCG Platinion Who We Are Boston Consulting Group partners with leaders in business and society to tackle their most important challenges and capture their greatest opportunities. BCG was the pioneer in business strategy when it",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A",
-    "Private equity",
-    "Transaction services",
-    "PE portfolio / fund finance"
-   ],
-   "workplace_type": "unknown",
-   "summary": "At BCG Platinion, we're looking for passionate, creative, and pragmatic technology consultants who help the world's leading investors and technology companies unlock digital value through product and tech…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 52000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.04,
-   "flags": [
-    "Requires previous deal experience (\"private equity experience/m&a experience is highly desirable but not essential\")",
-    "Asks for 3+ years' experience (technology strategy, product management, software…) - you have 5"
-   ],
-   "pros": [],
-   "match": 2321,
-   "deal_exp": "required",
    "advert_read": true
   },
   {
@@ -9095,6 +9294,106 @@
    "advert_read": true
   },
   {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
+   "title": "Assistant Director, Financial Due Diligence, Financial Services, Manchester",
+   "location": "Manchester",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Financial-Due-Diligence-Financial-Services-Manchester/25282",
+   "posted": "2026-09-24",
+   "department": "Strategy, Risk & Transactions Advisory",
+   "description": "article__content__view\"> Location Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 24-Sep-2026 Req # 25282 Job description Connect to your Industry This is your opportunity to join Deloitte's growing Mergers and Acquisitions ",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Transaction services",
+    "Finance",
+    "Corporate finance / M&A",
+    "Private equity"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "Our core services include acquisition and vendor due diligence, bid defence and support and reporting accountant services for capital market transactions.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 72200.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.03,
+   "flags": [
+    "Requires previous deal experience (\"appropriate focus on attention to details, conciseness and risk management previous…\")",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
+   ],
+   "pros": [
+    "Mentions ACA / a professional qualification - you hold the ACA",
+    "Asks for audit - core to your 5 yrs of audit",
+    "Excel-heavy"
+   ],
+   "match": 2108,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
+   "title": "Assistant Director, Financial Due Diligence, Private Equity, TMT, Tech",
+   "location": "Manchester",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-Financial-Due-Diligence-Private-Equity-TMT-Tech/25545",
+   "posted": "2026-11-11",
+   "department": "Strategy, Risk & Transactions Advisory",
+   "description": "article__content__view\"> Location Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 11-Nov-2026 Req # 25545 Job description Connect to your Industry This is your opportunity to join Deloitte's M&A Transactions private equity t",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Transaction services",
+    "Private equity",
+    "Finance",
+    "Corporate finance / M&A"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "Article__content__view\"> Location Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 11-Nov-2026 Req # 25545 Job description Connect to your Industry This…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 72200.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.03,
+   "flags": [
+    "Requires previous deal experience (\"ce with financial due diligence and transaction services experience of corporate and…\")",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
+   ],
+   "pros": [
+    "Mentions ACA / a professional qualification - you hold the ACA",
+    "Asks for audit - core to your 5 yrs of audit",
+    "Excel-heavy"
+   ],
+   "match": 2108,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
    "source": "successfactors",
    "company": "EY",
    "category": "big4",
@@ -9383,6 +9682,53 @@
     "Asks for accounting - core to your 5 yrs of audit"
    ],
    "match": 1971,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "smartrecruiters",
+   "company": "FRP Advisory",
+   "category": "mid_tier",
+   "title": "Assistant Manager/Manager - Corporate Finance",
+   "location": "Bristol, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/frpadvisory/744000166693584",
+   "posted": "2026-12-11",
+   "department": "Corporate Finance",
+   "description": "Job Title: Corporate Finance Assistant Manager/Manager Location: Bristol Job Type: Permanent – Full Time – Onsite Role overview An opportunity to become a significant member of a leading South West corporate finance team within a leading and highly successful national advisory fi",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "FRP Advisory",
+   "category_label": "Mid-tier advisory",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Finance",
+    "Transaction services"
+   ],
+   "workplace_type": "office",
+   "summary": "Job Title: Corporate Finance Assistant Manager/Manager Location: Bristol Job Type: Permanent – Full Time – Onsite Role overview An opportunity to become a significant member of a leading South West corporate…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 63800.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.03,
+   "flags": [
+    "Requires previous deal experience (\"mbers in all aspects of corporate finance activity, whilst progressing your career with…\")",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
+   ],
+   "pros": [
+    "Wants a qualified accountant - you're ICAEW ACA qualified"
+   ],
+   "match": 1901,
    "deal_exp": "required",
    "advert_read": true
   },
@@ -9946,6 +10292,54 @@
    "source": "efinancialcareers",
    "company": "PER, Private Equity Recruitment",
    "category": "other",
+   "title": "Investment Executive, Mid Market Tech and Services focused PE Fund, London, UK",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Executive_Mid_Market_Tech_and_Services_focused_PE_Fund_London_UK.id24933447",
+   "posted": "2026-12-11",
+   "department": "",
+   "description": "Investment Executive, Mid Market Tech and Services focused PE Fund, London, UK When you click apply, you will be redirected to the company’s website . Please ensure you have completed the company’s application process on their platform to fully apply. About our client We are work",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "entry",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Private equity",
+    "Transaction services",
+    "PE portfolio / fund finance"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Investment Executive, Mid Market Tech and Services focused PE Fund, London, UK When you click apply, you will be redirected to the company’s website .",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 34000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.05,
+   "flags": [
+    "Requires previous deal experience (\"relevant experience in transaction services or corporate finance, typically around 2-6…\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
+   ],
+   "pros": [],
+   "match": 1632,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "PER, Private Equity Recruitment",
+   "category": "other",
    "title": "Investment Executive, Leading Mid-Market Private Equity, London, UK",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Executive_Leading_Mid-Market_Private_Equity_London_UK.id25053271",
@@ -9974,54 +10368,6 @@
    ],
    "workplace_type": "unknown",
    "summary": "Investment Executive, Leading Mid-Market Private Equity, London, UK When you click apply, you will be redirected to the company’s website .",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 34000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.05,
-   "flags": [
-    "Requires previous deal experience (\"relevant experience in transaction services or corporate finance, typically around 2-6…\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
-   ],
-   "pros": [],
-   "match": 1632,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "PER, Private Equity Recruitment",
-   "category": "other",
-   "title": "Investment Executive, Mid Market Tech and Services focused PE Fund, London, UK",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Executive_Mid_Market_Tech_and_Services_focused_PE_Fund_London_UK.id24933447",
-   "posted": "2026-12-07",
-   "department": "",
-   "description": "Investment Executive, Mid Market Tech and Services focused PE Fund, London, UK When you click apply, you will be redirected to the company’s website . Please ensure you have completed the company’s application process on their platform to fully apply. About our client We are work",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "entry",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity",
-    "Transaction services",
-    "PE portfolio / fund finance"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Investment Executive, Mid Market Tech and Services focused PE Fund, London, UK When you click apply, you will be redirected to the company’s website .",
    "currency": "GBP",
    "base_pay": null,
    "comp": 34000,
@@ -10716,58 +11062,6 @@
    "advert_read": true
   },
   {
-   "source": "efinancialcareers",
-   "company": "Taylor Root",
-   "category": "other",
-   "title": "Business Integrity & Due Diligence Manager",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Business_Integrity__Due_Diligence_Manager.id25055786",
-   "posted": "2026-12-04",
-   "department": "",
-   "description": "Business Integrity & Due Diligence Manager Business Integrity & Due Diligence Manager London or Nairobi We're working with an international investment organisation looking to appoint a Business Integrity Manager to join its global Legal and Business Integrity function. This is a ",
-   "salary_min": 80000.0,
-   "salary_max": 80000.0,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Business Integrity & Due Diligence Manager Business Integrity & Due Diligence Manager London or Nairobi We're working with an international investment organisation looking to appoint a Business Integrity…",
-   "currency": "GBP",
-   "base_pay": 80000,
-   "comp": 84000.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    80000.0,
-    80000.0
-   ],
-   "pay_all_in": false,
-   "reach": 0.01,
-   "flags": [
-    "Requires previous deal experience (\"experience conducting complex due diligence and investigations\")",
-    "Asks for 5+ years' experience (financial crime, business integrity, compliance or a…) - you have 5",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Wants a qualified accountant - you're ICAEW ACA qualified"
-   ],
-   "match": 852,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
    "source": "workable",
    "company": "Interpath Advisory",
    "category": "mid_tier",
@@ -10853,207 +11147,6 @@
    "pros": [],
    "match": 743,
    "deal_exp": null,
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Simmons & Simmons LLP",
-   "category": "other",
-   "title": "Supervising Associate - Private Equity",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Supervising_Associate_-_Private_Equity.id24976132",
-   "posted": "2026-11-06",
-   "department": "",
-   "description": "Supervising Associate - Private Equity Our international Corporate practice operates across the firm's network of offices in Europe, the Middle East and Asia. Our clients encompass leading private equity sponsors, asset managers, investment funds, national and multinational corpo",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity",
-    "Corporate finance / M&A",
-    "PE portfolio / fund finance"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "You will work closely with colleagues across the UK and our international offices, collaborating within a collegiate and well-integrated private equity team.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 52000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.01,
-   "flags": [
-    "Requires previous deal experience (\"you are a qualified lawyer with 3-5 years' pqe and strong experience advising on private…\")",
-    "Asks for 3+ years post-qualification - you qualified in 2026 (about 0.9 yrs PQE)"
-   ],
-   "pros": [
-    "Wants a qualified accountant - you're ICAEW ACA qualified",
-    "Excel-heavy"
-   ],
-   "match": 701,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Metis Search",
-   "category": "other",
-   "title": "French speaking | Investment Banking M&A Generalist Analyst & Associate",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-French_speaking__Investment_Banking_MA_Generalist_Analyst__Associate.id25010694",
-   "posted": "2026-12-06",
-   "department": "",
-   "description": "A well-established European investment banking platform is looking to appoint a French-speaking Analyst and Associate into their growing Generalist M&A team in London. The platform is recognised for delivering high-quality advice across the UK mid-market, on a broad range of tran",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A",
-    "Investment banking",
-    "Finance",
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "A well-established European investment banking platform is looking to appoint a French-speaking Analyst and Associate into their growing Generalist M&A team in London.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 52000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.01,
-   "flags": [
-    "Requires previous deal experience (\"1-4 years experience in investment banking\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
-    "Needs fluent French"
-   ],
-   "pros": [
-    "Mentions ACA / a professional qualification - you hold the ACA",
-    "Excel-heavy"
-   ],
-   "match": 619,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "oracle",
-   "company": "J.P. Morgan",
-   "category": "bulge_bracket",
-   "title": "Investment Banking - EMEA FIG (Iberia) - Vice President - London",
-   "location": "LONDON, LONDON, United Kingdom",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810401",
-   "posted": "2026-11-20",
-   "department": "Client Management / Client Management",
-   "description": "About the role We are seeking an experienced Investment Banking Vice President to join our EMEA Financial Institutions Group (FIG), with a focus on Iberia. Based in London, you will lead and execute strategic advisory and financing assignments for financial institution clients ac",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "J.P. Morgan",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investment banking",
-    "Corporate finance / M&A",
-    "Valuations / restructuring"
-   ],
-   "workplace_type": "unknown",
-   "summary": "We are seeking an experienced Investment Banking Vice President to join our EMEA Financial Institutions Group (FIG), with a focus on Iberia.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.0,
-   "flags": [
-    "Requires previous deal experience (\"required qualifications and experience significant investment banking experience…\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
-    "Needs fluent Spanish",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
-    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
-   ],
-   "pros": [],
-   "match": 612,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "rothschild",
-   "company": "Rothschild & Co",
-   "category": "boutique",
-   "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
-   "location": "United Kingdom, London",
-   "url": "https://www.rothschildandco.com/en/careers/experienced-professionals/vacancies/denmark-investment-banking-analyst-ldn-global-advisory/",
-   "posted": "",
-   "department": "Global Advisory / Full time / Analyst/Executive/Investment Analyst",
-   "description": "Category Location Denmark Investment Banking, Analyst, LDN, Global Advisory Global Advisory Analyst/Executive/Investment Analyst Full time London United Kingdom Share Article LinkedIn X Email Sharing Link Overview of Role In our Global Advisory division, we provide impartial, exp",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Rothschild & Co",
-   "category_label": "IB boutique / advisory",
-   "level": "entry",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investment banking",
-    "Finance",
-    "Corporate finance / M&A",
-    "Private equity",
-    "Valuations / restructuring"
-   ],
-   "workplace_type": "unknown",
-   "summary": "We design and execute strategic M&A and financing solutions for our clients and act as a trusted partner, taking a long-term and independent view on the challenges they face.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 105000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.01,
-   "flags": [
-    "Requires previous deal experience (\"d/or bsc degree from a leading university experience, skills and competencies required…\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
-    "Needs fluent Danish",
-    "Analyst roles at banks and funds are very competitive, and you'd join below your current grade"
-   ],
-   "pros": [],
-   "match": 605,
-   "deal_exp": "required",
    "advert_read": true
   },
   {
@@ -11425,6 +11518,54 @@
     "Excel-heavy"
    ],
    "match": 144,
+   "deal_exp": "desirable",
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "KKR",
+   "category": "pe_megafund",
+   "title": "Private Equity - Global Impact - 2027 Off Cycle Intern",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Private_Equity_-_Global_Impact_-_2027_Off_Cycle_Intern.id25074565",
+   "posted": "2026-12-11",
+   "department": "",
+   "description": "Private Equity - Global Impact - 2027 Off Cycle Intern COMPANY OVERVIEW KKR is a leading global investment firm that offers alternative asset management as well as capital markets and insurance solutions. KKR aims to generate attractive investment returns by following a patient a",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Private equity (large)",
+   "level": "intern",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Private equity",
+    "PE portfolio / fund finance"
+   ],
+   "workplace_type": "office",
+   "summary": "A Global Impact Private Equity Intern in our London office will engage in all aspects of the private equity investment process, including sourcing and evaluating potential investments, presenting opportunities…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 70000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.0,
+   "flags": [
+    "Internship / apprenticeship - not for a qualified Assistant Manager",
+    "Student / recent-graduate only",
+    "Deal experience is a plus, not required (\"given the strong autonomy provided to interns, a former experience in private…\")"
+   ],
+   "pros": [],
+   "match": 78,
    "deal_exp": "desirable",
    "advert_read": true
   },
