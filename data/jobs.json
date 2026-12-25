@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T13:10:20Z",
- "seconds": 1530,
+ "generated_at": "2026-12-25T12:59:30Z",
+ "seconds": 1564,
  "sources": [
   {
    "source": "Adzuna",
@@ -23,9 +23,8 @@
   {
    "source": "Bank of America",
    "kind": "workday",
-   "ok": false,
-   "error": "https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
-   "carried": 1
+   "ok": true,
+   "count": 20
   },
   {
    "source": "Barclays",
@@ -36,14 +35,14 @@
   {
    "source": "Blackstone",
    "kind": "workday",
-   "ok": false,
-   "error": "https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)"
+   "ok": true,
+   "count": 3
   },
   {
    "source": "Carlyle",
    "kind": "workday",
-   "ok": false,
-   "error": "https://carlyle.wd1.myworkdayjobs.com/wday/cxs/carlyle/Carlyle/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)"
+   "ok": true,
+   "count": 5
   },
   {
    "source": "Citi",
@@ -99,7 +98,7 @@
    "source": "Goldman Sachs",
    "kind": "goldman",
    "ok": true,
-   "count": 425
+   "count": 424
   },
   {
    "source": "Grant Thornton UK",
@@ -111,7 +110,7 @@
    "source": "HSBC",
    "kind": "eightfold",
    "ok": true,
-   "count": 64
+   "count": 62
   },
   {
    "source": "Houlihan Lokey",
@@ -183,9 +182,8 @@
   {
    "source": "Morgan Stanley",
    "kind": "workday",
-   "ok": false,
-   "error": "https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
-   "carried": 5
+   "ok": true,
+   "count": 11
   },
   {
    "source": "PwC",
@@ -227,10 +225,10 @@
    "source": "eFinancialCareers",
    "kind": "efc",
    "ok": true,
-   "count": 262
+   "count": 265
   }
  ],
- "total_seen": 907,
+ "total_seen": 930,
  "jobs": [
   {
    "source": "efinancialcareers",
@@ -416,6 +414,54 @@
    "advert_read": true
   },
   {
+   "source": "efinancialcareers",
+   "company": "One Ten Associates",
+   "category": "other",
+   "title": "Fund Controller - CLO",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Fund_Controller_-_CLO.id24752911",
+   "posted": "2026-12-24",
+   "department": "",
+   "description": "A brilliant opportunity for someone with strong CLO accounting / fund control experience to join a leading global, multi-strategy hedge fund. We’re looking for a Controller to take significant ownership of the accounting, reporting and financial control across the firm’s CLO plat",
+   "salary_min": 80000.0,
+   "salary_max": 140000.0,
+   "salary_currency": null,
+   "salary_text": "£80k - £140k",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "back",
+   "region": "UK",
+   "interest": 0.8,
+   "tracks": [
+    "PE portfolio / fund finance",
+    "Finance"
+   ],
+   "workplace_type": "unknown",
+   "summary": "A brilliant opportunity for someone with strong CLO accounting / fund control experience to join a leading global, multi-strategy hedge fund.",
+   "currency": "GBP",
+   "base_pay": 110000,
+   "comp": 112200.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    80000.0,
+    140000.0
+   ],
+   "pay_all_in": false,
+   "reach": 0.53,
+   "flags": [
+    "Advert text not read - check whether deal experience is required"
+   ],
+   "pros": [],
+   "match": 50260,
+   "deal_exp": null,
+   "advert_read": false
+  },
+  {
    "source": "successfactors",
    "company": "EY",
    "category": "big4",
@@ -599,52 +645,7 @@
    "pros": [],
    "match": 42160,
    "deal_exp": null,
-   "advert_read": false,
-   "stale_since": "2026-12-22"
-  },
-  {
-   "source": "workday",
-   "company": "Morgan Stanley",
-   "category": "bulge_bracket",
-   "title": "Investment Banking Division - FIG Benelux - Associate  -",
-   "location": "London, United Kingdom",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/London-United-Kingdom/Investment-Banking-Division---FIG-Benelux---Associate---_JR040350",
-   "posted": "2026-11-22",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Morgan Stanley",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investment banking"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 160000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.26,
-   "flags": [
-    "Advert text not read - check whether deal experience is required",
-    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
-   ],
-   "pros": [],
-   "match": 42160,
-   "deal_exp": null,
-   "advert_read": false,
-   "stale_since": "2026-12-22"
+   "advert_read": false
   },
   {
    "source": "workday",
@@ -1100,8 +1101,7 @@
    "pros": [],
    "match": 32252,
    "deal_exp": null,
-   "advert_read": false,
-   "stale_since": "2026-12-22"
+   "advert_read": false
   },
   {
    "source": "workday",
@@ -1431,51 +1431,6 @@
    "match": 28363,
    "deal_exp": null,
    "advert_read": true
-  },
-  {
-   "source": "workday",
-   "company": "Morgan Stanley",
-   "category": "bulge_bracket",
-   "title": "Investment Banking - UK FIG - Vice President / Snr Associate",
-   "location": "London, United Kingdom",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/London-United-Kingdom/Investment-Banking---UK-Financial-Institutions-Group---Associate_JR040296",
-   "posted": "2026-11-22",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Morgan Stanley",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investment banking"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.1,
-   "flags": [
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
-    "Advert text not read - check whether deal experience is required",
-    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
-   ],
-   "pros": [],
-   "match": 27072,
-   "deal_exp": null,
-   "advert_read": false,
-   "stale_since": "2026-12-22"
   },
   {
    "source": "workday",
@@ -2338,14 +2293,14 @@
   },
   {
    "source": "efinancialcareers",
-   "company": "Phoenix Group",
+   "company": "Apex Group Ltd",
    "category": "other",
-   "title": "Investment Manager, Portfolio Strategy (RS&AM)",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Manager_Portfolio_Strategy_RSAM.id25109371",
-   "posted": "2026-12-23",
+   "title": "Senior Fund Accountant - Financial Reporting",
+   "location": "Chelmsford, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-Chelmsford-Senior_Fund_Accountant_-_Financial_Reporting.id24870331",
+   "posted": "2026-10-09",
    "department": "",
-   "description": "Investment Manager, Portfolio Strategy (RS&AM) Job Description We're looking for an Investment Manager, Portfolio Strategy within Strategy & Solutions, Capital Markets function here at Standard Life. Reporting into the Head of Portfolio Strategy, Strategy and Solutions, helping s",
+   "description": "Senior Fund Accountant - Financial Reporting The Apex Group was established in Bermuda in 2003 and is now one of the world's largest fund administration and middle office solutions providers. Our business is unique in its ability to reach globally, service locally and provide cro",
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -2357,31 +2312,31 @@
    },
    "src": "eFinancialCareers",
    "category_label": "Other employer",
-   "level": "senior",
-   "function": "front",
+   "level": "mid",
+   "function": "back",
    "region": "UK",
-   "interest": 1.0,
+   "interest": 0.8,
    "tracks": [
+    "PE portfolio / fund finance",
+    "Finance",
+    "Corporate finance / M&A",
     "Private equity"
    ],
-   "workplace_type": "hybrid",
-   "summary": "Investment Manager, Portfolio Strategy (RS&AM) Job Description We're looking for an Investment Manager, Portfolio Strategy within Strategy & Solutions, Capital Markets function here at Standard Life.",
+   "workplace_type": "unknown",
+   "summary": "For our business, for clients, and for you Senior Fund Accountant - Financial Reporting - UK Open-Ended Products, ManCo services Location: Chelmsford Summary of the Position As a Senior Fund Accountant within…",
    "currency": "GBP",
-   "base_pay": 85000,
-   "comp": 89200.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    85000.0,
-    85000.0
+   "base_pay": null,
+   "comp": 42000.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.71,
+   "flags": [],
+   "pros": [
+    "Asks for 5+ yrs (financial reporting, fund accounting…) - you have 5",
+    "Asks for audit, financial reporting, control environment - core to your 5 yrs of audit"
    ],
-   "pay_all_in": false,
-   "reach": 0.24,
-   "flags": [
-    "Python/SQL is a plus, not required",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [],
-   "match": 22960,
+   "match": 22903,
    "deal_exp": null,
    "advert_read": true
   },
@@ -3215,51 +3170,6 @@
    "match": 15827,
    "deal_exp": null,
    "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Apex Group Ltd",
-   "category": "other",
-   "title": "Senior Fund Accountant - Financial Reporting",
-   "location": "Chelmsford, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-Chelmsford-Senior_Fund_Accountant_-_Financial_Reporting.id24870331",
-   "posted": "2026-10-09",
-   "department": "",
-   "description": "The Apex Group was established in Bermuda in 2003 and is now one of the world's largest fund administration and middle office solutions providers. Our business is unique in its ability to reach globally, service locally and provide cross-jurisdictional services. With our clients ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": ""
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "back",
-   "region": "UK",
-   "interest": 0.8,
-   "tracks": [
-    "PE portfolio / fund finance",
-    "Finance"
-   ],
-   "workplace_type": "unknown",
-   "summary": "The Apex Group was established in Bermuda in 2003 and is now one of the world's largest fund administration and middle office solutions providers.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 38800.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.53,
-   "flags": [
-    "Advert text not read - check whether deal experience is required"
-   ],
-   "pros": [],
-   "match": 15626,
-   "deal_exp": null,
-   "advert_read": false
   },
   {
    "source": "greenhouse",
@@ -7321,7 +7231,7 @@
    "title": "Restructuring Analyst to Associate | Investment bank",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Restructuring_Analyst_to_Associate__Investment_bank.id25010693",
-   "posted": "2026-12-18",
+   "posted": "2026-12-24",
    "department": "",
    "description": "A leading UK mid-market investment banking platform is looking to appoint an Analyst/Associate into its growing Restructuring team in London. The platform is recognised for advising corporates, sponsors, lenders and other stakeholders on a broad range of stressed and distressed s",
    "salary_min": null,
@@ -10181,202 +10091,6 @@
    "advert_read": true
   },
   {
-   "source": "successfactors",
-   "company": "EY",
-   "category": "big4",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Manager - London",
-   "location": "London, United Kingdom, SE1 2AF +3 more…",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Manager-London-SE1-2AF/1446348333/",
-   "posted": "",
-   "department": "",
-   "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. UKI Assurance - Transaction Forensics - Sales & ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "EY",
-   "category_label": "Big 4",
-   "level": "senior",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.4,
-   "tracks": [
-    "Valuations / restructuring",
-    "Transaction services",
-    "Corporate finance / M&A"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "EY's Forensic and Integrity Services – Sale and Purchase Agreements (SPA) team provides expert support to clients, investment banks, lawyers, and deal teams on Mergers and Acquisitions (M&A) pricing mechanisms…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 85000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.04,
-   "flags": [
-    "Requires previous deal experience (\"aca / acca / ca / icas / icaew or international equivalent experience coordinating m&a…\")",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Wants people management - you run audit teams as an Assistant Manager",
-    "Wants a qualified accountant - you're ICAEW ACA qualified",
-    "Asks for assurance - core to your 5 yrs of audit"
-   ],
-   "match": 1743,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "successfactors",
-   "company": "EY",
-   "category": "big4",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Manager - London/Regions",
-   "location": "London, United Kingdom, SE1 2AF +3 more…",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Manager-LondonRegions-SE1-2AF/1446348233/",
-   "posted": "",
-   "department": "",
-   "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. UKI Assurance - Transaction Forensics - Sales & ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "EY",
-   "category_label": "Big 4",
-   "level": "senior",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.4,
-   "tracks": [
-    "Valuations / restructuring",
-    "Transaction services",
-    "Corporate finance / M&A"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "EY's Forensic and Integrity Services – Sale and Purchase Agreements (SPA) team provides expert support to clients, investment banks, lawyers, and deal teams on Mergers and Acquisitions (M&A) pricing mechanisms…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 85000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.04,
-   "flags": [
-    "Requires previous deal experience (\"aca / acca / ca / icas / icaew or international equivalent experience coordinating m&a…\")",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Wants people management - you run audit teams as an Assistant Manager",
-    "Wants a qualified accountant - you're ICAEW ACA qualified",
-    "Asks for assurance - core to your 5 yrs of audit"
-   ],
-   "match": 1743,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "successfactors",
-   "company": "EY",
-   "category": "big4",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London/Regions",
-   "location": "London, United Kingdom, SE1 2AF +3 more…",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-LondonRegions-SE1-2AF/1443326733/",
-   "posted": "",
-   "department": "",
-   "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. UKI Assurance - Transaction Forensics - Sales & ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "EY",
-   "category_label": "Big 4",
-   "level": "senior",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.4,
-   "tracks": [
-    "Valuations / restructuring",
-    "Transaction services",
-    "Corporate finance / M&A",
-    "Private equity"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "EY's Transaction Forensics – Sale and Purchase Agreements (SPA) team provides expert support to clients, investment banks, lawyers, and deal teams on Mergers and Acquisitions (M&A) pricing mechanisms and the…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 85000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.04,
-   "flags": [
-    "Requires previous deal experience (\"aca / acca / ca / icas / icaew or international equivalent significant experience of m&a…\")",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Wants a qualified accountant - you're ICAEW ACA qualified",
-    "Asks for assurance - core to your 5 yrs of audit"
-   ],
-   "match": 1743,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "successfactors",
-   "company": "EY",
-   "category": "big4",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London",
-   "location": "London, United Kingdom, SE1 2AF +3 more…",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-London-SE1-2AF/1443326833/",
-   "posted": "",
-   "department": "",
-   "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. UKI Assurance - Transaction Forensics - Sales & ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "EY",
-   "category_label": "Big 4",
-   "level": "senior",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.4,
-   "tracks": [
-    "Valuations / restructuring",
-    "Transaction services",
-    "Corporate finance / M&A",
-    "Private equity"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "EY's Transaction Forensics – Sale and Purchase Agreements (SPA) team provides expert support to clients, investment banks, lawyers, and deal teams on Mergers and Acquisitions (M&A) pricing mechanisms and the…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 85000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.04,
-   "flags": [
-    "Requires previous deal experience (\"aca / acca / ca / icas / icaew or international equivalent significant experience of m&a…\")",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Wants a qualified accountant - you're ICAEW ACA qualified",
-    "Asks for assurance - core to your 5 yrs of audit"
-   ],
-   "match": 1743,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
    "source": "radancy",
    "company": "BDO UK",
    "category": "mid_tier",
@@ -11287,6 +11001,202 @@
   },
   {
    "source": "efinancialcareers",
+   "company": "Metis Search",
+   "category": "other",
+   "title": "French speaking | Investment Banking M&A Generalist Analyst & Associate",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-French_speaking__Investment_Banking_MA_Generalist_Analyst__Associate.id25010694",
+   "posted": "2026-12-24",
+   "department": "",
+   "description": "A well-established European investment banking platform is looking to appoint a French-speaking Analyst and Associate into their growing Generalist M&A team in London. The platform is recognised for delivering high-quality advice across the UK mid-market, on a broad range of tran",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "competitive",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Investment banking",
+    "Finance",
+    "Transaction services"
+   ],
+   "workplace_type": "unknown",
+   "summary": "A well-established European investment banking platform is looking to appoint a French-speaking Analyst and Associate into their growing Generalist M&A team in London.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 52000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.01,
+   "flags": [
+    "Requires previous deal experience (\"1-4 years experience in investment banking\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
+    "Needs fluent French"
+   ],
+   "pros": [
+    "Mentions ACA / a professional qualification - you hold the ACA",
+    "Excel-heavy"
+   ],
+   "match": 619,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "rothschild",
+   "company": "Rothschild & Co",
+   "category": "boutique",
+   "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
+   "location": "United Kingdom, London",
+   "url": "https://www.rothschildandco.com/en/careers/experienced-professionals/vacancies/denmark-investment-banking-analyst-ldn-global-advisory/",
+   "posted": "",
+   "department": "Global Advisory / Full time / Analyst/Executive/Investment Analyst",
+   "description": "Category Location Denmark Investment Banking, Analyst, LDN, Global Advisory Global Advisory Analyst/Executive/Investment Analyst Full time London United Kingdom Share Article LinkedIn X Email Sharing Link Overview of Role In our Global Advisory division, we provide impartial, exp",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Rothschild & Co",
+   "category_label": "IB boutique / advisory",
+   "level": "entry",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Investment banking",
+    "Finance",
+    "Corporate finance / M&A",
+    "Private equity",
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "unknown",
+   "summary": "We design and execute strategic M&A and financing solutions for our clients and act as a trusted partner, taking a long-term and independent view on the challenges they face.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 105000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.01,
+   "flags": [
+    "Requires previous deal experience (\"d/or bsc degree from a leading university experience, skills and competencies required…\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
+    "Needs fluent Danish",
+    "Analyst roles at banks and funds are very competitive, and you'd join below your current grade"
+   ],
+   "pros": [],
+   "match": 605,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
+   "title": "Director, M&A, Transaction Management Office",
+   "location": "London, Manchester",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Director-M-A-Transaction-Management-Office/22803",
+   "posted": "2026-12-15",
+   "department": "Strategy, Risk & Transactions Advisory",
+   "description": "article__content__view\"> Location London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 15-Dec-2026 Req # 22803 Job description Connect to your Industry Join the UK's leading M&A services business. The strength and depth o",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "exec",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Transaction services",
+    "Investment banking",
+    "Private equity"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "You will join the market leading Transaction Management Office (“TMO”) team and will work with clients at the center of complex Equity Capital Markets (“ECM”) and M&A transactions within a high performing team…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 140000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.0,
+   "flags": [
+    "Requires previous deal experience (\"we typically deploy experienced transaction professionals to support the central deal /…\")"
+   ],
+   "pros": [
+    "Asks for audit, accounting - core to your 5 yrs of audit"
+   ],
+   "match": 582,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
+   "title": "Director, M&A, QRM",
+   "location": "Bristol, Cardiff, Edinburgh, Leeds, London, Manchester",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Director-M-A-QRM/25601",
+   "posted": "2026-12-21",
+   "department": "Strategy, Risk & Transactions Advisory",
+   "description": "article__content__view\"> Location Bristol, Cardiff, Edinburgh, Leeds, London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 21-Dec-2026 Req # 25601 Job description Director QRM- M&A Connect to your Industry Driven by Deloi",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "exec",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Transaction services",
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "Article__content__view\"> Location Bristol, Cardiff, Edinburgh, Leeds, London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 21-Dec-2026 Req # 25601 Job…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 140000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.0,
+   "flags": [
+    "Requires previous deal experience (\"connect to your skills and professional experience your responsibilities as a core member…\")"
+   ],
+   "pros": [
+    "Mentions ACA / a professional qualification - you hold the ACA",
+    "Asks for assurance, accounting - core to your 5 yrs of audit"
+   ],
+   "match": 582,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
    "company": "Goldman Sachs, Inc.",
    "category": "bulge_bracket",
    "title": "2027 | EMEA | London | Asset Management, Infrastructure Private Equity | Seasonal/Off-Cycle",
@@ -11463,52 +11373,7 @@
    "pros": [],
    "match": 306,
    "deal_exp": null,
-   "advert_read": false,
-   "stale_since": "2026-12-22"
-  },
-  {
-   "source": "workday",
-   "company": "Morgan Stanley",
-   "category": "bulge_bracket",
-   "title": "Investment Banking Division - Industrials - Associate",
-   "location": "London, United Kingdom",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/London-United-Kingdom/Investment-Banking-Division---Industrials---Associate_JR033441",
-   "posted": "2026-11-22",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Morgan Stanley",
-   "category_label": "Investment bank",
-   "level": "intern",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investment banking"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 60000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.01,
-   "flags": [
-    "Internship / apprenticeship - not for a qualified Assistant Manager",
-    "Advert text not read - check whether deal experience is required"
-   ],
-   "pros": [],
-   "match": 306,
-   "deal_exp": null,
-   "advert_read": false,
-   "stale_since": "2026-12-22"
+   "advert_read": false
   },
   {
    "source": "greenhouse",
