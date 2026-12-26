@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T12:59:30Z",
- "seconds": 1564,
+ "generated_at": "2026-12-26T12:19:01Z",
+ "seconds": 1531,
  "sources": [
   {
    "source": "Adzuna",
@@ -23,8 +23,9 @@
   {
    "source": "Bank of America",
    "kind": "workday",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
+   "carried": 1
   },
   {
    "source": "Barclays",
@@ -35,14 +36,14 @@
   {
    "source": "Blackstone",
    "kind": "workday",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)"
   },
   {
    "source": "Carlyle",
    "kind": "workday",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "https://carlyle.wd1.myworkdayjobs.com/wday/cxs/carlyle/Carlyle/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)"
   },
   {
    "source": "Citi",
@@ -61,8 +62,7 @@
    "source": "Deutsche Bank",
    "kind": "workday",
    "ok": false,
-   "error": "https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
-   "carried": 6
+   "error": "https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)"
   },
   {
    "source": "EY",
@@ -182,8 +182,9 @@
   {
    "source": "Morgan Stanley",
    "kind": "workday",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
+   "carried": 2
   },
   {
    "source": "PwC",
@@ -207,7 +208,7 @@
    "source": "Rothschild & Co",
    "kind": "rothschild",
    "ok": true,
-   "count": 13
+   "count": 7
   },
   {
    "source": "Teneo",
@@ -225,10 +226,10 @@
    "source": "eFinancialCareers",
    "kind": "efc",
    "ok": true,
-   "count": 265
+   "count": 266
   }
  ],
- "total_seen": 930,
+ "total_seen": 903,
  "jobs": [
   {
    "source": "efinancialcareers",
@@ -645,7 +646,8 @@
    "pros": [],
    "match": 42160,
    "deal_exp": null,
-   "advert_read": false
+   "advert_read": false,
+   "stale_since": "2026-12-25"
   },
   {
    "source": "workday",
@@ -692,50 +694,6 @@
    "deal_exp": null,
    "advert_read": false,
    "stale_since": "2026-12-22"
-  },
-  {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "CEEMEA (Emerging Markets) Investment Banking Associate",
-   "location": "London, 21 Moorfields",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/London-21-Moorfields/CEEMEA--Emerging-Markets--Investment-Banking-Associate_R0460587",
-   "posted": "2026-12-10",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investment banking"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 160000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.26,
-   "flags": [
-    "Advert text not read - check whether deal experience is required",
-    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
-   ],
-   "pros": [],
-   "match": 42160,
-   "deal_exp": null,
-   "advert_read": false,
-   "stale_since": "2026-12-18"
   },
   {
    "source": "workable",
@@ -830,50 +788,6 @@
    "match": 39681,
    "deal_exp": "open",
    "advert_read": true
-  },
-  {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "Senior Fund CFO Specialist",
-   "location": "London, 45 Cannon Street",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/London-45-Cannon-Street/Fund-CFO-Fund-Operations-Specialist---Infrastructure-Private-Equity_R0391811",
-   "posted": "2026-11-18",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 0.8,
-   "tracks": [
-    "PE portfolio / fund finance"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 160000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.26,
-   "flags": [
-    "Advert text not read - check whether deal experience is required",
-    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
-   ],
-   "pros": [],
-   "match": 35836,
-   "deal_exp": null,
-   "advert_read": false,
-   "stale_since": "2026-12-18"
   },
   {
    "source": "efinancialcareers",
@@ -1101,51 +1015,8 @@
    "pros": [],
    "match": 32252,
    "deal_exp": null,
-   "advert_read": false
-  },
-  {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "Fund Accounting Specialist",
-   "location": "London, 45 Cannon Street",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/London-45-Cannon-Street/Fund-Accounting-Specialist_R0456731-1",
-   "posted": "2026-11-18",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "back",
-   "region": "UK",
-   "interest": 0.8,
-   "tracks": [
-    "PE portfolio / fund finance",
-    "Finance"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 72000.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.53,
-   "flags": [
-    "Advert text not read - check whether deal experience is required"
-   ],
-   "pros": [],
-   "match": 32252,
-   "deal_exp": null,
    "advert_read": false,
-   "stale_since": "2026-12-18"
+   "stale_since": "2026-12-25"
   },
   {
    "source": "efinancialcareers",
@@ -1433,96 +1304,51 @@
    "advert_read": true
   },
   {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "Transaction Lead, Transaction Advisory",
-   "location": "London, 21 Moorfields",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/London-21-Moorfields/Transaction-Lead--Transaction-Advisory_R0452451",
-   "posted": "2026-12-10",
+   "source": "efinancialcareers",
+   "company": "Checkout.com",
+   "category": "fintech",
+   "title": "Manager, Corporate Finance & M&A",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Manager_Corporate_Finance__MA.id25091301",
+   "posted": "2026-12-26",
    "department": "",
-   "description": "",
+   "description": "Manager, Corporate Finance & M&A Company Description We're Checkout.com. You might not know our name, but companies like eBay, Spotify, Klarna, Uber, and Sony do, because we're behind many of the digital experiences you use every day. We are where the world checks out, enabling o",
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "salary_text": "",
+   "salary_text": "Competitive",
    "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Fintech / broker",
    "level": "senior",
    "function": "front",
    "region": "UK",
    "interest": 1.0,
    "tracks": [
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.1,
-   "flags": [
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
-    "Advert text not read - check whether deal experience is required",
-    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
-   ],
-   "pros": [],
-   "match": 27072,
-   "deal_exp": null,
-   "advert_read": false,
-   "stale_since": "2026-12-18"
-  },
-  {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "Fund Finance Specialist, AVP - Private Markets",
-   "location": "London, 45 Cannon Street",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/London-45-Cannon-Street/Fund-CFO-Specialist--MAS-PE_R0443128-2",
-   "posted": "2026-11-27",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity",
-    "PE portfolio / fund finance",
+    "Corporate finance / M&A",
     "Finance"
    ],
-   "workplace_type": "unknown",
-   "summary": "",
+   "workplace_type": "hybrid",
+   "summary": "Manager, Corporate Finance & M&A Company Description We're Checkout.com. You might not know our name, but companies like eBay, Spotify, Klarna, Uber, and Sony do, because we're behind many of the digital…",
    "currency": "GBP",
    "base_pay": null,
-   "comp": 260000,
+   "comp": 110000,
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "reach": 0.1,
+   "reach": 0.24,
    "flags": [
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch",
-    "Advert text not read - check whether deal experience is required",
-    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
+    "Financial modelling is a plus - worth a modelling course",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
    ],
    "pros": [],
-   "match": 27072,
+   "match": 28297,
    "deal_exp": null,
-   "advert_read": false,
-   "stale_since": "2026-12-18"
+   "advert_read": true
   },
   {
    "source": "workable",
@@ -2292,107 +2118,6 @@
    "advert_read": true
   },
   {
-   "source": "efinancialcareers",
-   "company": "Apex Group Ltd",
-   "category": "other",
-   "title": "Senior Fund Accountant - Financial Reporting",
-   "location": "Chelmsford, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-Chelmsford-Senior_Fund_Accountant_-_Financial_Reporting.id24870331",
-   "posted": "2026-10-09",
-   "department": "",
-   "description": "Senior Fund Accountant - Financial Reporting The Apex Group was established in Bermuda in 2003 and is now one of the world's largest fund administration and middle office solutions providers. Our business is unique in its ability to reach globally, service locally and provide cro",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "back",
-   "region": "UK",
-   "interest": 0.8,
-   "tracks": [
-    "PE portfolio / fund finance",
-    "Finance",
-    "Corporate finance / M&A",
-    "Private equity"
-   ],
-   "workplace_type": "unknown",
-   "summary": "For our business, for clients, and for you Senior Fund Accountant - Financial Reporting - UK Open-Ended Products, ManCo services Location: Chelmsford Summary of the Position As a Senior Fund Accountant within…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 42000.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.71,
-   "flags": [],
-   "pros": [
-    "Asks for 5+ yrs (financial reporting, fund accounting…) - you have 5",
-    "Asks for audit, financial reporting, control environment - core to your 5 yrs of audit"
-   ],
-   "match": 22903,
-   "deal_exp": null,
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "LegalAndGeneral",
-   "category": "other",
-   "title": "Fund Finance Manager - Private Markets",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Fund_Finance_Manager_-_Private_Markets.id25074754",
-   "posted": "2026-12-11",
-   "department": "",
-   "description": "Fund Finance Manager - Private Markets Company Description Legal & General (L&G) is a leading UK financial services group and major global investor. We've been safeguarding people's financial futures since 1836, and strive to build a better society, while improving the lives of o",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity",
-    "PE portfolio / fund finance",
-    "Finance",
-    "Corporate finance / M&A",
-    "Valuations / restructuring"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "We're looking for a proactive and commercially minded Fund Finance Manager to join our growing Private Markets business at Legal & General Asset Management.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 75000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.28,
-   "flags": [
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Wants a qualified accountant - you're ICAEW ACA qualified",
-    "Excel-heavy"
-   ],
-   "match": 22188,
-   "deal_exp": null,
-   "advert_read": true
-  },
-  {
    "source": "avature",
    "company": "Deloitte UK",
    "category": "big4",
@@ -2435,49 +2160,6 @@
    "match": 21123,
    "deal_exp": null,
    "advert_read": true
-  },
-  {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "Valuation Control Strat",
-   "location": "London, 21 Moorfields",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/London-21-Moorfields/Valuation-Control-Strat_R0459765",
-   "posted": "2026-12-02",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "back",
-   "region": "UK",
-   "interest": 0.4,
-   "tracks": [
-    "Valuations / restructuring"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 72000.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.53,
-   "flags": [
-    "Advert text not read - check whether deal experience is required"
-   ],
-   "pros": [],
-   "match": 20869,
-   "deal_exp": null,
-   "advert_read": false,
-   "stale_since": "2026-12-18"
   },
   {
    "source": "efinancialcareers",
@@ -3172,6 +2854,51 @@
    "advert_read": true
   },
   {
+   "source": "efinancialcareers",
+   "company": "Apex Group Ltd",
+   "category": "other",
+   "title": "Senior Fund Accountant - Financial Reporting",
+   "location": "Chelmsford, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-Chelmsford-Senior_Fund_Accountant_-_Financial_Reporting.id24870331",
+   "posted": "2026-10-09",
+   "department": "",
+   "description": "The Apex Group was established in Bermuda in 2003 and is now one of the world's largest fund administration and middle office solutions providers. Our business is unique in its ability to reach globally, service locally and provide cross-jurisdictional services. With our clients ",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "back",
+   "region": "UK",
+   "interest": 0.8,
+   "tracks": [
+    "PE portfolio / fund finance",
+    "Finance"
+   ],
+   "workplace_type": "unknown",
+   "summary": "The Apex Group was established in Bermuda in 2003 and is now one of the world's largest fund administration and middle office solutions providers.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 38800.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.53,
+   "flags": [
+    "Advert text not read - check whether deal experience is required"
+   ],
+   "pros": [],
+   "match": 15626,
+   "deal_exp": null,
+   "advert_read": false
+  },
+  {
    "source": "greenhouse",
    "company": "Teneo",
    "category": "mid_tier",
@@ -3581,57 +3308,6 @@
     "Mentions ACA / a professional qualification - you hold the ACA"
    ],
    "match": 10612,
-   "deal_exp": null,
-   "advert_read": true
-  },
-  {
-   "source": "rothschild",
-   "company": "Rothschild & Co",
-   "category": "boutique",
-   "title": "CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker)",
-   "location": "United Kingdom, London",
-   "url": "https://www.rothschildandco.com/en/careers/experienced-professionals/vacancies/cee-investment-banking-senior-analystassociate-ldn--global-advisory-greek-speaker/",
-   "posted": "",
-   "department": "Global Advisory / Full time / Analyst/Executive/Investment Analyst",
-   "description": "Category Location CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker) Global Advisory Analyst/Executive/Investment Analyst Full time London United Kingdom Share Article LinkedIn X Email Sharing Link Overview of Role An informed and impartial pe",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Rothschild & Co",
-   "category_label": "IB boutique / advisory",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investment banking",
-    "Finance",
-    "Transaction services",
-    "Corporate finance / M&A",
-    "Private equity",
-    "Valuations / restructuring"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Category Location CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker) Global Advisory Analyst/Executive/Investment Analyst Full time London United Kingdom Share Article…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 165000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.06,
-   "flags": [
-    "Needs fluent Greek",
-    "Asks for a 2:1 degree - check your class meets it",
-    "IB / PE associate roles mostly hire ex-analysts or Big 4 deals people - a stretch straight from audit"
-   ],
-   "pros": [
-    "Excel-heavy"
-   ],
-   "match": 10230,
    "deal_exp": null,
    "advert_read": true
   },
@@ -5924,7 +5600,7 @@
    "title": "Associate Director, Investment banking- Energy",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Associate_Director_Investment_banking-_Energy.id25035136",
-   "posted": "2026-12-20",
+   "posted": "2026-12-26",
    "department": "",
    "description": "Associate Director, Energy Investment Banking London | Leading Global Investment Bank Join a Growing Energy Advisory Platform with Strong Deal Flow and International Exposure A leading global investment bank is looking to hire an Associate Director to join its Energy Investment B",
    "salary_min": 165000.0,
@@ -6024,7 +5700,7 @@
    "title": "Assoc 3-VP2 M&A - Energy & Power, Utilities & Infrastructure M&A - global investment bank",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Assoc_3-VP2_MA_-_Energy__Power_Utilities__Infrastructure_MA_-_global_investment_bank.id24428865",
-   "posted": "2026-12-19",
+   "posted": "2026-12-25",
    "department": "",
    "description": "A leading investment banking name is expanding their London based Energy & Infrastructure group and seeking a VP (or Senior Associate) to oversee execution expertise and partner with seniors on origination. This is an exciting time for the platform as it receives significant inve",
    "salary_min": null,
@@ -7085,7 +6761,7 @@
    "title": "Business Services M&A (Analyst 3 to Associate 2) - global boutique investment bank",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Business_Services_MA_Analyst_3_to_Associate_2_-_global_boutique_investment_bank.id23150098",
-   "posted": "2026-12-19",
+   "posted": "2026-12-25",
    "department": "",
    "description": "A significant Business Services M&A platform on the front foot, gaining market share and expanding. The team has multiple European MDs, boasts strong deal flow and an excellent track record. Deals are broadly ~100-500m EV and they are focused on mid-market private equity with a n",
    "salary_min": null,
@@ -7226,6 +6902,57 @@
   },
   {
    "source": "efinancialcareers",
+   "company": "Selby Jennings",
+   "category": "other",
+   "title": "Investment Banking M&A Senior Analyst (Secondaries)",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Banking_MA_Senior_Analyst_Secondaries.id25046956",
+   "posted": "2026-12-25",
+   "department": "",
+   "description": "Senior Analyst Investment Banking M&A- Secondaries Overview An established Investment Banking Advisory team is seeking to hire a senior analyst to support increasing transaction activity across both LP-led and GP-led secondary transactions. This is a growth hire offering exposure",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Negotiable",
+   "workplace": null,
+   "extra": {
+    "closes": "2026-12-31",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Investment banking",
+    "Finance",
+    "Transaction services",
+    "Private equity",
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Senior Analyst Investment Banking M&A- Secondaries Overview An established Investment Banking Advisory team is seeking to hire a senior analyst to support increasing transaction activity across both LP-led and…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 52000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.06,
+   "flags": [
+    "Requires previous deal experience (\"1-2 years of full-time experience within m&a, private equity, private capital advisory…\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
+   ],
+   "pros": [],
+   "match": 3095,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
    "company": "Metis Search",
    "category": "other",
    "title": "Restructuring Analyst to Associate | Investment bank",
@@ -7277,63 +7004,12 @@
   },
   {
    "source": "efinancialcareers",
-   "company": "Selby Jennings",
-   "category": "other",
-   "title": "Investment Banking M&A Senior Analyst (Secondaries)",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Banking_MA_Senior_Analyst_Secondaries.id25046956",
-   "posted": "2026-12-19",
-   "department": "",
-   "description": "Senior Analyst Investment Banking M&A- Secondaries Overview An established Investment Banking Advisory team is seeking to hire a senior analyst to support increasing transaction activity across both LP-led and GP-led secondary transactions. This is a growth hire offering exposure",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Negotiable",
-   "workplace": null,
-   "extra": {
-    "closes": "2026-12-31",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A",
-    "Investment banking",
-    "Finance",
-    "Transaction services",
-    "Private equity",
-    "Valuations / restructuring"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Senior Analyst Investment Banking M&A- Secondaries Overview An established Investment Banking Advisory team is seeking to hire a senior analyst to support increasing transaction activity across both LP-led and…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 52000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.06,
-   "flags": [
-    "Requires previous deal experience (\"1-2 years of full-time experience within m&a, private equity, private capital advisory…\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
-   ],
-   "pros": [],
-   "match": 3095,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
    "company": "Goodman Masson",
    "category": "other",
    "title": "Associate 3 to VP2 - Consumer (inc Consumer Health) & Retail investment banking",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Associate_3_to_VP2_-_Consumer_inc_Consumer_Health__Retail_investment_banking.id10564130",
-   "posted": "2026-12-19",
+   "posted": "2026-12-25",
    "department": "",
    "description": "A tier 1 Consumer & Retail investment banking franchise is seeking a Consumer and Retail banker in London. Consumer, Retail and/or Healthcare experience accrued in a well-regarded investment bank or boutique is required. Broader Consumer and Retail experience and/or specific expe",
    "salary_min": null,
@@ -7866,52 +7542,6 @@
    "source": "avature",
    "company": "Deloitte UK",
    "category": "big4",
-   "title": "Manager, Mergers and Acquisitions People",
-   "location": "London, Manchester",
-   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Mergers-and-Acquisitions-People/24564",
-   "posted": "2026-08-10",
-   "department": "Strategy, Risk & Transactions Advisory",
-   "description": "article__content__view\"> Location London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 10-Aug-2026 Req # 24564 Job description Connect to your Industry Join the UK's leading M&A services business. The strength and depth o",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deloitte UK",
-   "category_label": "Big 4",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / M&A",
-    "Transaction services"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "You will join the market leading M&A People team within the Strategy, Risk & Transactions Advisory. You will develop an impressive range of commercial consulting skills that will fast-track your career and…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 85000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.03,
-   "flags": [
-    "Requires previous deal experience (\"ers and teams degree qualified or equivalent experience connect to your business -…\")",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Asks for audit - core to your 5 yrs of audit"
-   ],
-   "match": 2755,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "avature",
-   "company": "Deloitte UK",
-   "category": "big4",
    "title": "Senior Manager, M&A People",
    "location": "London",
    "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Senior-Manager-M-A-People/25885",
@@ -7945,6 +7575,52 @@
    "reach": 0.03,
    "flags": [
     "Requires previous deal experience (\"elivery risks degree qualified or equivalent experience connect to your business -…\")",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
+   ],
+   "pros": [
+    "Asks for audit - core to your 5 yrs of audit"
+   ],
+   "match": 2755,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
+   "title": "Manager, Mergers and Acquisitions People",
+   "location": "London, Manchester",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Mergers-and-Acquisitions-People/24564",
+   "posted": "2026-08-10",
+   "department": "Strategy, Risk & Transactions Advisory",
+   "description": "article__content__view\"> Location London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 10-Aug-2026 Req # 24564 Job description Connect to your Industry Join the UK's leading M&A services business. The strength and depth o",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Transaction services"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "You will join the market leading M&A People team within the Strategy, Risk & Transactions Advisory. You will develop an impressive range of commercial consulting skills that will fast-track your career and…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 85000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.03,
+   "flags": [
+    "Requires previous deal experience (\"ers and teams degree qualified or equivalent experience connect to your business -…\")",
     "Manager-level: a step up from Assistant Manager while changing field - a stretch"
    ],
    "pros": [
@@ -9945,7 +9621,7 @@
    "title": "M&A Analyst 2- Energy & Infrastructure Investment Banking",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-MA_Analyst_2-_Energy__Infrastructure_Investment_Banking.id11476256",
-   "posted": "2026-12-19",
+   "posted": "2026-12-25",
    "department": "",
    "description": "A leading global investment bank is expanding their European Energy & Infra team in London and seeking someone at Analyst 2. This is a high profile, large, established and successful platform that centres on Renewables, Transition, P&U, BESS, broader Power generation across the r",
    "salary_min": null,
@@ -10431,50 +10107,6 @@
    "match": 1587,
    "deal_exp": "required",
    "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Deloitte",
-   "category": "big4",
-   "title": "Director, TRS - Contingency Planning and Insolvency",
-   "location": "Birmingham, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-Birmingham-Director_TRS_-_Contingency_Planning_and_Insolvency.id25067481",
-   "posted": "2026-12-09",
-   "department": "",
-   "description": "Job description Director, Turnaround, Restructuring and Special Situations - Contingency Planning and Insolvency Connect to your Industry The Turnaround, Restructuring and Special Situations team provides independent financial turnaround and strategic advice to a range of stakeho",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": ""
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Big 4",
-   "level": "exec",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.4,
-   "tracks": [
-    "Valuations / restructuring"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Director, Turnaround, Restructuring and Special Situations - Contingency Planning and Insolvency Connect to your Industry The Turnaround, Restructuring and Special Situations team provides independent…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 119000.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.03,
-   "flags": [
-    "Advert text not read - check whether deal experience is required"
-   ],
-   "pros": [],
-   "match": 1502,
-   "deal_exp": null,
-   "advert_read": false
   },
   {
    "source": "efinancialcareers",
@@ -11053,55 +10685,6 @@
    "advert_read": true
   },
   {
-   "source": "rothschild",
-   "company": "Rothschild & Co",
-   "category": "boutique",
-   "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
-   "location": "United Kingdom, London",
-   "url": "https://www.rothschildandco.com/en/careers/experienced-professionals/vacancies/denmark-investment-banking-analyst-ldn-global-advisory/",
-   "posted": "",
-   "department": "Global Advisory / Full time / Analyst/Executive/Investment Analyst",
-   "description": "Category Location Denmark Investment Banking, Analyst, LDN, Global Advisory Global Advisory Analyst/Executive/Investment Analyst Full time London United Kingdom Share Article LinkedIn X Email Sharing Link Overview of Role In our Global Advisory division, we provide impartial, exp",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Rothschild & Co",
-   "category_label": "IB boutique / advisory",
-   "level": "entry",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investment banking",
-    "Finance",
-    "Corporate finance / M&A",
-    "Private equity",
-    "Valuations / restructuring"
-   ],
-   "workplace_type": "unknown",
-   "summary": "We design and execute strategic M&A and financing solutions for our clients and act as a trusted partner, taking a long-term and independent view on the challenges they face.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 105000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.01,
-   "flags": [
-    "Requires previous deal experience (\"d/or bsc degree from a leading university experience, skills and competencies required…\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
-    "Needs fluent Danish",
-    "Analyst roles at banks and funds are very competitive, and you'd join below your current grade"
-   ],
-   "pros": [],
-   "match": 605,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
    "source": "avature",
    "company": "Deloitte UK",
    "category": "big4",
@@ -11192,6 +10775,58 @@
     "Asks for assurance, accounting - core to your 5 yrs of audit"
    ],
    "match": 582,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "Jefferies",
+   "category": "bulge_bracket",
+   "title": "IB M&A - Analyst/Associate (Greek speaking)",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-IB_MA_-_AnalystAssociate_Greek_speaking.id25026441",
+   "posted": "2026-11-23",
+   "department": "",
+   "description": "IB M&A - Analyst/Associate (Greek speaking) Job Description Investment Banking - Mergers & Acquisitions (Greek Speaker) Analyst / Associate Location: London Overview Jefferies is seeking to hire a high-performing M&A Analyst or Associate to join its London Investment Banking team",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / M&A",
+    "Investment banking",
+    "Finance",
+    "Transaction services",
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "unknown",
+   "summary": "IB M&A - Analyst/Associate (Greek speaking) Job Description Investment Banking - Mergers & Acquisitions (Greek Speaker) Analyst / Associate Location: London Overview Jefferies is seeking to hire a…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 100000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.01,
+   "flags": [
+    "Requires previous deal experience (\"associate: bachelor's or master's degree plus relevant prior investment banking experience\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
+    "Needs fluent Greek",
+    "Analyst roles at banks and funds are very competitive, and you'd join below your current grade"
+   ],
+   "pros": [],
+   "match": 576,
    "deal_exp": "required",
    "advert_read": true
   },
@@ -11373,7 +11008,8 @@
    "pros": [],
    "match": 306,
    "deal_exp": null,
-   "advert_read": false
+   "advert_read": false,
+   "stale_since": "2026-12-25"
   },
   {
    "source": "greenhouse",
