@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T13:31:54Z",
- "seconds": 1551,
+ "generated_at": "2026-12-31T13:52:04Z",
+ "seconds": 1564,
  "sources": [
   {
    "source": "Adzuna",
@@ -23,8 +23,9 @@
   {
    "source": "Bank of America",
    "kind": "workday",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
+   "carried": 2
   },
   {
    "source": "Barclays",
@@ -35,8 +36,8 @@
   {
    "source": "Blackstone",
    "kind": "workday",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)"
   },
   {
    "source": "Carlyle",
@@ -84,7 +85,7 @@
    "source": "FRP Advisory",
    "kind": "smartrecruiters",
    "ok": true,
-   "count": 41
+   "count": 40
   },
   {
    "source": "General Atlantic",
@@ -96,7 +97,7 @@
    "source": "Goldman Sachs",
    "kind": "goldman",
    "ok": true,
-   "count": 430
+   "count": 424
   },
   {
    "source": "Grant Thornton UK",
@@ -132,13 +133,13 @@
    "source": "J.P. Morgan",
    "kind": "oracle",
    "ok": true,
-   "count": 339
+   "count": 335
   },
   {
    "source": "Jefferies",
    "kind": "oleeo",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "source": "KPMG UK",
@@ -223,10 +224,10 @@
    "source": "eFinancialCareers",
    "kind": "efc",
    "ok": true,
-   "count": 260
+   "count": 261
   }
  ],
- "total_seen": 978,
+ "total_seen": 967,
  "jobs": [
   {
    "source": "efinancialcareers",
@@ -371,6 +372,56 @@
     "Asks for audit - core to your 5 yrs of audit"
    ],
    "match": 64908,
+   "deal_exp": null,
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
+   "company": "One Ten Associates",
+   "category": "other",
+   "title": "Fund Controller - CLO",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Fund_Controller_-_CLO.id24752911",
+   "posted": "2026-12-30",
+   "department": "",
+   "description": "A brilliant opportunity for someone with strong CLO accounting / fund control experience to join a leading global, multi-strategy hedge fund. We’re looking for a Controller to take significant ownership of the accounting, reporting and financial control across the firm’s CLO plat",
+   "salary_min": 80000.0,
+   "salary_max": 140000.0,
+   "salary_currency": null,
+   "salary_text": "£80k - £140k",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "back",
+   "region": "UK",
+   "interest": 0.8,
+   "tracks": [
+    "PE portfolio / fund finance",
+    "Finance"
+   ],
+   "workplace_type": "unknown",
+   "summary": "A brilliant opportunity for someone with strong CLO accounting / fund control experience to join a leading global, multi-strategy hedge fund.",
+   "currency": "GBP",
+   "base_pay": 110000,
+   "comp": 112200.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    80000.0,
+    140000.0
+   ],
+   "pay_all_in": false,
+   "reach": 0.65,
+   "flags": [],
+   "pros": [
+    "Asks for 5+ yrs (with an accounting qualification…) - you have 5",
+    "Asks for accounting - core to your 5 yrs of audit"
+   ],
+   "match": 62086,
    "deal_exp": null,
    "advert_read": true
   },
@@ -925,7 +976,8 @@
    "pros": [],
    "match": 32252,
    "deal_exp": null,
-   "advert_read": false
+   "advert_read": false,
+   "stale_since": "2026-12-30"
   },
   {
    "source": "workday",
@@ -968,7 +1020,8 @@
    "pros": [],
    "match": 32252,
    "deal_exp": null,
-   "advert_read": false
+   "advert_read": false,
+   "stale_since": "2026-12-30"
   },
   {
    "source": "efinancialcareers",
@@ -1058,53 +1111,6 @@
     "Wants people management - you run audit teams as an Assistant Manager"
    ],
    "match": 32240,
-   "deal_exp": null,
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Quilter",
-   "category": "asset_manager",
-   "title": "Investment Manager",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Investment_Manager.id25091724",
-   "posted": "2026-12-29",
-   "department": "",
-   "description": "About the Business Quilter Cheviot has been the wealth manager of choice for individuals and families for over 250 years, and today is one of the UK's largest wealth management firms offering expert discretionary investment management and financial advice. We offer a highly perso",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "Competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Asset manager / markets infra",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Private equity"
-   ],
-   "workplace_type": "unknown",
-   "summary": "We are seeking an ambitious, commercially minded and relationship-focused Investment Manager to help drive the continued growth of our charity business.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 120000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.26,
-   "flags": [
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Asks for assurance - core to your 5 yrs of audit"
-   ],
-   "match": 30870,
    "deal_exp": null,
    "advert_read": true
   },
@@ -1975,12 +1981,12 @@
    "source": "successfactors",
    "company": "EY",
    "category": "big4",
-   "title": "Manager, Private Capital Transactions, London",
+   "title": "Senior Manager, Private Capital Transactions, London",
    "location": "London, United Kingdom, SE1 2AF",
-   "url": "https://careers.ey.com/ey/job/London-Manager%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1251096201/",
+   "url": "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250878701/",
    "posted": "",
    "department": "",
-   "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. Manager - Private Capital Transactions, Internat",
+   "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. Senior Manager - Private Capital Transactions, I",
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -2023,12 +2029,12 @@
    "source": "successfactors",
    "company": "EY",
    "category": "big4",
-   "title": "Senior Manager, Private Capital Transactions, London",
+   "title": "Manager, Private Capital Transactions, London",
    "location": "London, United Kingdom, SE1 2AF",
-   "url": "https://careers.ey.com/ey/job/London-Senior-Manager%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1250878701/",
+   "url": "https://careers.ey.com/ey/job/London-Manager%2C-Private-Capital-Transactions%2C-London-SE1-2AF/1251096201/",
    "posted": "",
    "department": "",
-   "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. Senior Manager - Private Capital Transactions, I",
+   "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. Manager - Private Capital Transactions, Internat",
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -2780,8 +2786,8 @@
    "category": "mid_tier",
    "title": "Assistant Manager - Restructuring Advisory",
    "location": "Manchester, England, United Kingdom",
-   "url": "https://jobs.smartrecruiters.com/frpadvisory/744000160924533",
-   "posted": "2026-11-10",
+   "url": "https://jobs.smartrecruiters.com/frpadvisory/744000169514049",
+   "posted": "2026-12-31",
    "department": "",
    "description": "Role Overview We are looking for an Assistant Manager to join our growing Restructuring Advisory team. You will work on a wide range of assignments across both advisory and formal engagements. These will include pre-lend and short-term cash flow forecast reviews, alongside option",
    "salary_min": null,
@@ -3328,7 +3334,7 @@
    "location": "United Kingdom, London",
    "url": "https://www.rothschildandco.com/en/careers/experienced-professionals/vacancies/cee-investment-banking-senior-analystassociate-ldn--global-advisory-greek-speaker/",
    "posted": "",
-   "department": "Investment Banking / Full time / Analyst/Executive/Investment Analyst",
+   "department": "Global Advisory / Full time / Analyst/Executive/Investment Analyst",
    "description": "Category Location CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker) Global Advisory Analyst/Executive/Investment Analyst Full time London United Kingdom Share Article LinkedIn X Email Sharing Link Overview of Role An informed and impartial pe",
    "salary_min": null,
    "salary_max": null,
@@ -4055,10 +4061,10 @@
    "source": "smartrecruiters",
    "company": "FRP Advisory",
    "category": "mid_tier",
-   "title": "Forensic Accounting Manager or Senior Manager",
+   "title": "Manager / Senior Manager - Forensic Accounting",
    "location": "Belfast, Northern Ireland, United Kingdom",
-   "url": "https://jobs.smartrecruiters.com/frpadvisory/744000160925969",
-   "posted": "2026-11-10",
+   "url": "https://jobs.smartrecruiters.com/frpadvisory/744000169515249",
+   "posted": "2026-12-31",
    "department": "Forensic Accounting",
    "description": "Role Overview This role sits within FRP's Forensic Services team in Belfast and focuses on delivering forensic accounting services in relation to personal injury matters. Working closely with solicitors, insurers, counsel and other stakeholders, you will manage engagements involv",
    "salary_min": null,
@@ -6592,53 +6598,6 @@
    "advert_read": true
   },
   {
-   "source": "smartrecruiters",
-   "company": "FRP Advisory",
-   "category": "mid_tier",
-   "title": "Graduate Trainee – Forensic Services",
-   "location": "London, England, United Kingdom",
-   "url": "https://jobs.smartrecruiters.com/frpadvisory/744000163747979",
-   "posted": "2026-11-25",
-   "department": "Forensic Services",
-   "description": "Our Forensic Services team has an exciting opportunity at graduate trainee level to join our friendly and collegiate Forensic Accounting team and to train for their ACA (ICAEW) accounting qualification with a target start date of September 2027. If you already have an understandi",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "FRP Advisory",
-   "category_label": "Mid-tier advisory",
-   "level": "entry",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.4,
-   "tracks": [
-    "Valuations / restructuring"
-   ],
-   "workplace_type": "unknown",
-   "summary": "If you already have an understanding of what forensic accounting entails and are eager to start your career by completing your accountancy training within a forensic accounting role, read on!",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 34000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.18,
-   "flags": [
-    "Graduate programme - you'd restart at graduate grade and pay",
-    "Asks for a 2:1 degree - check your class meets it"
-   ],
-   "pros": [
-    "Mentions ACA / a professional qualification - you hold the ACA",
-    "Asks for accounting - core to your 5 yrs of audit",
-    "Excel-heavy"
-   ],
-   "match": 3436,
-   "deal_exp": null,
-   "advert_read": true
-  },
-  {
    "source": "efinancialcareers",
    "company": "Universities Superannuation Scheme Limited",
    "category": "other",
@@ -6941,6 +6900,57 @@
   },
   {
    "source": "efinancialcareers",
+   "company": "Metis Search",
+   "category": "other",
+   "title": "Restructuring Analyst to Associate | Investment bank",
+   "location": "London, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Restructuring_Analyst_to_Associate__Investment_bank.id25010693",
+   "posted": "2026-12-30",
+   "department": "",
+   "description": "A leading UK mid-market investment banking platform is looking to appoint an Analyst/Associate into its growing Restructuring team in London. The platform is recognised for advising corporates, sponsors, lenders and other stakeholders on a broad range of stressed and distressed s",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "competitive",
+   "workplace": null,
+   "extra": {
+    "closes": "",
+    "full_text": true
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Other employer",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Investment banking",
+    "Valuations / restructuring",
+    "Finance",
+    "Corporate finance / M&A"
+   ],
+   "workplace_type": "unknown",
+   "summary": "A leading UK mid-market investment banking platform is looking to appoint an Analyst/Associate into its growing Restructuring team in London.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 52000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.06,
+   "flags": [
+    "Requires previous deal experience (\"1–4 years' experience within investment banking, restructuring, or modelling\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
+   ],
+   "pros": [
+    "Mentions ACA / a professional qualification - you hold the ACA"
+   ],
+   "match": 3095,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "efinancialcareers",
    "company": "Selby Jennings",
    "category": "other",
    "title": "Investment Banking M&A Senior Analyst (Secondaries)",
@@ -6986,57 +6996,6 @@
     "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
    ],
    "pros": [],
-   "match": 3095,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "efinancialcareers",
-   "company": "Metis Search",
-   "category": "other",
-   "title": "Restructuring Analyst to Associate | Investment bank",
-   "location": "London, United Kingdom",
-   "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-Restructuring_Analyst_to_Associate__Investment_bank.id25010693",
-   "posted": "2026-12-24",
-   "department": "",
-   "description": "A leading UK mid-market investment banking platform is looking to appoint an Analyst/Associate into its growing Restructuring team in London. The platform is recognised for advising corporates, sponsors, lenders and other stakeholders on a broad range of stressed and distressed s",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "competitive",
-   "workplace": null,
-   "extra": {
-    "closes": "",
-    "full_text": true
-   },
-   "src": "eFinancialCareers",
-   "category_label": "Other employer",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investment banking",
-    "Valuations / restructuring",
-    "Finance",
-    "Corporate finance / M&A"
-   ],
-   "workplace_type": "unknown",
-   "summary": "A leading UK mid-market investment banking platform is looking to appoint an Analyst/Associate into its growing Restructuring team in London.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 52000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.06,
-   "flags": [
-    "Requires previous deal experience (\"1–4 years' experience within investment banking, restructuring, or modelling\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help"
-   ],
-   "pros": [
-    "Mentions ACA / a professional qualification - you hold the ACA"
-   ],
    "match": 3095,
    "deal_exp": "required",
    "advert_read": true
@@ -8776,55 +8735,6 @@
    "source": "avature",
    "company": "Deloitte UK",
    "category": "big4",
-   "title": "Manager, Business Services, Lead Advisory, Mergers and Acquisitions",
-   "location": "London",
-   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Business-Services-Lead-Advisory-Mergers-and-Acquisitions/24440",
-   "posted": "2026-07-29",
-   "department": "Strategy, Risk & Transactions Advisory",
-   "description": "article__content__view\"> Location London Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 29-Jul-2026 Req # 24440 Job description Connect to your Industry Deloitte’s M&A Lead Advisory business is a market-leading team of sector speciali",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deloitte UK",
-   "category_label": "Big 4",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Transaction services",
-    "Corporate finance / M&A",
-    "Private equity"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "As a Manager within the Business Services team in the M&A Lead Advisory business, you will play an integral role in delivering trusted advice to our clients.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 85000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "reach": 0.02,
-   "flags": [
-    "Requires previous deal experience (\"cfa or equivalent qualification experience in wider professional services / finance…\")",
-    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
-    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
-   ],
-   "pros": [
-    "Mentions ACA / a professional qualification - you hold the ACA",
-    "Asks for audit - core to your 5 yrs of audit"
-   ],
-   "match": 2204,
-   "deal_exp": "required",
-   "advert_read": true
-  },
-  {
-   "source": "avature",
-   "company": "Deloitte UK",
-   "category": "big4",
    "title": "Mergers and Acquisitions Lead Advisory, Senior Manager",
    "location": "London",
    "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Mergers-and-Acquisitions-Lead-Advisory-Senior-Manager/26047",
@@ -8850,6 +8760,55 @@
    ],
    "workplace_type": "hybrid",
    "summary": "As a Senior Manager within the Business Services team in the M&A Lead Advisory business, you will play an integral role in delivering trusted advice to our clients.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 85000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.02,
+   "flags": [
+    "Requires previous deal experience (\"cfa or equivalent qualification experience in wider professional services / finance…\")",
+    "Wants financial modelling skills - audit doesn't build these; a modelling course would help",
+    "Manager-level: a step up from Assistant Manager while changing field - a stretch"
+   ],
+   "pros": [
+    "Mentions ACA / a professional qualification - you hold the ACA",
+    "Asks for audit - core to your 5 yrs of audit"
+   ],
+   "match": 2204,
+   "deal_exp": "required",
+   "advert_read": true
+  },
+  {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
+   "title": "Manager, Business Services, Lead Advisory, Mergers and Acquisitions",
+   "location": "London",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Business-Services-Lead-Advisory-Mergers-and-Acquisitions/24440",
+   "posted": "2026-07-29",
+   "department": "Strategy, Risk & Transactions Advisory",
+   "description": "article__content__view\"> Location London Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 29-Jul-2026 Req # 24440 Job description Connect to your Industry Deloitte’s M&A Lead Advisory business is a market-leading team of sector speciali",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Transaction services",
+    "Corporate finance / M&A",
+    "Private equity"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "As a Manager within the Business Services team in the M&A Lead Advisory business, you will play an integral role in delivering trusted advice to our clients.",
    "currency": "GBP",
    "base_pay": null,
    "comp": 85000,
@@ -10292,6 +10251,50 @@
    "advert_read": true
   },
   {
+   "source": "efinancialcareers",
+   "company": "Azets",
+   "category": "mid_tier",
+   "title": "Corporate Restructuring & Insolvency Director",
+   "location": "Glasgow, United Kingdom",
+   "url": "https://www.efinancialcareers.co.uk/jobs-UK-Glasgow-Corporate_Restructuring__Insolvency_Director.id25126108",
+   "posted": "2026-12-31",
+   "department": "",
+   "description": "; ; Who are Azets Azets are a leading firm of Accountants and Business Advisers operating across the UK, Ireland and the Nordics, we have over a wide network of employees and an abundance of inspiring opportunities to join one of our many offices! We are a top ten accountancy fir",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "Competitive",
+   "workplace": null,
+   "extra": {
+    "closes": ""
+   },
+   "src": "eFinancialCareers",
+   "category_label": "Mid-tier advisory",
+   "level": "exec",
+   "function": "other",
+   "region": "UK",
+   "interest": 0.4,
+   "tracks": [
+    "Valuations / restructuring"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Day to day duties Deliver corporate restructuring, solvent and insolvency projects as a lead advisor Deal with personal insolvency matters Act as a client-facing a",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 102000.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "reach": 0.03,
+   "flags": [
+    "Advert text not read - check whether deal experience is required"
+   ],
+   "pros": [],
+   "match": 1287,
+   "deal_exp": null,
+   "advert_read": false
+  },
+  {
    "source": "smartrecruiters",
    "company": "FRP Advisory",
    "category": "mid_tier",
@@ -10726,7 +10729,7 @@
    "title": "French speaking | Investment Banking M&A Generalist Analyst & Associate",
    "location": "London, United Kingdom",
    "url": "https://www.efinancialcareers.co.uk/jobs-UK-London-French_speaking__Investment_Banking_MA_Generalist_Analyst__Associate.id25010694",
-   "posted": "2026-12-24",
+   "posted": "2026-12-30",
    "department": "",
    "description": "A well-established European investment banking platform is looking to appoint a French-speaking Analyst and Associate into their growing Generalist M&A team in London. The platform is recognised for delivering high-quality advice across the UK mid-market, on a broad range of tran",
    "salary_min": null,
